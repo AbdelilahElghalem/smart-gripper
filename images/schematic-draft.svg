@@ -1,0 +1,1154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 1200" width="1700" height="1200"><title>Gripper sensor board, draft schematic</title><style>text{font-family:Arial,Helvetica,sans-serif}.title{font-size:17px;font-weight:bold;fill:#1b3a5c}.ref{font-size:12px;font-weight:bold;fill:#7a1f1f}
+.val{font-size:11px;fill:#333}.pin{font-size:11px;fill:#222}.num{font-size:8px;fill:#777}.net{font-size:11px;font-weight:bold;fill:#0b5fa5}.gnd{font-size:10px;fill:#555}
+.wire{stroke:#1c7c3c;fill:none}.sym{stroke:#7a1f1f;fill:none;stroke-width:1.6}.nc{stroke:#0b5fa5;fill:none}.body{stroke:#7a1f1f;fill:#fff8d6;stroke-width:1.3}
+.fill{stroke:#7a1f1f;fill:#d9b98c}.none{stroke:#7a1f1f;fill:none;stroke-width:1.3}.dot{fill:#1c7c3c}.block{fill:none;stroke:#9aa7b5;stroke-dasharray:7 5}</style><rect width="1700" height="1200" fill="#fff"/><rect class="block" x="20" y="20" width="1660" height="330" rx="6"/>
+<text class="title" x="34" y="44" text-anchor="start">1. Power: 24 V or USB in, 3.3 V out</text>
+<rect class="body" x="50" y="105" width="80" height="101.19999999999999" rx="2"/>
+<text class="ref" x="90.0" y="87" text-anchor="middle">J1</text>
+<text class="val" x="90.0" y="100" text-anchor="middle">Micro-Fit 2x2</text>
+<polyline class="wire" stroke-width="1.4" points="130,122.6 152,122.6"/>
+<text class="num" x="141.0" y="119.6" text-anchor="middle">1</text>
+<text class="pin" x="125" y="126.6" text-anchor="end">+24V</text>
+<polyline class="wire" stroke-width="1.4" points="130,144.6 152,144.6"/>
+<text class="num" x="141.0" y="141.6" text-anchor="middle">2</text>
+<text class="pin" x="125" y="148.6" text-anchor="end">GND</text>
+<text class="gnd" x="156" y="148.6" text-anchor="start">GND</text>
+<polyline class="wire" stroke-width="1.4" points="130,166.6 152,166.6"/>
+<text class="num" x="141.0" y="163.6" text-anchor="middle">3</text>
+<text class="pin" x="125" y="170.6" text-anchor="end">CANH</text>
+<text class="net" x="156" y="170.6" text-anchor="start">CANH</text>
+<polyline class="wire" stroke-width="1.4" points="130,188.6 152,188.6"/>
+<text class="num" x="141.0" y="185.6" text-anchor="middle">4</text>
+<text class="pin" x="125" y="192.6" text-anchor="end">CANL</text>
+<text class="net" x="156" y="192.6" text-anchor="start">CANL</text>
+<polyline class="wire" stroke-width="1.4" points="152,122.6 190,122.6"/>
+<g transform="translate(214,122.6) rotate(0)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="24" y2="0"/><rect class="none" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="214" y="112.6" text-anchor="middle">F1</text>
+<text class="val" x="214" y="142.6" text-anchor="middle">0.5 A PTC</text>
+<polyline class="wire" stroke-width="1.4" points="238,122.6 340,122.6"/>
+<circle class="dot" cx="280" cy="122.6" r="3"/>
+<polyline class="wire" stroke-width="1.4" points="280,122.6 280,151"/>
+<g transform="rotate(180 280 175)">
+<g transform="translate(280,175) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-8" y2="0"/><line class="wire" stroke-width="1.4" x1="8" y1="0" x2="24" y2="0"/><path class="body" d="M-8-8V8L8 0Z"/><path class="sym" stroke-width="2" d="M4-8H8V8H12"/></g>
+</g>
+<text class="ref" x="293" y="173" text-anchor="start">D1</text>
+<text class="val" x="293" y="186" text-anchor="start">SMAJ28A</text>
+<polyline class="wire" stroke-width="1.4" points="280,199 280,207"/>
+<polyline class="sym" stroke-width="1.4" points="271,207 289,207"/>
+<polyline class="sym" stroke-width="1.4" points="274,211 286,211"/>
+<polyline class="sym" stroke-width="1.4" points="277,215 283,215"/>
+<g transform="translate(364,122.6) rotate(0)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-8" y2="0"/><line class="wire" stroke-width="1.4" x1="8" y1="0" x2="24" y2="0"/><path class="body" d="M-8-8V8L8 0Z"/><path class="sym" stroke-width="2" d="M8-8V8"/></g>
+<text class="ref" x="364" y="112.6" text-anchor="middle">D2</text>
+<text class="val" x="364" y="142.6" text-anchor="middle">PMEG6010CEJ</text>
+<g transform="translate(364,270) rotate(0)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-8" y2="0"/><line class="wire" stroke-width="1.4" x1="8" y1="0" x2="24" y2="0"/><path class="body" d="M-8-8V8L8 0Z"/><path class="sym" stroke-width="2" d="M8-8V8"/></g>
+<text class="ref" x="364" y="260" text-anchor="middle">D3</text>
+<text class="val" x="364" y="290" text-anchor="middle">PMEG6010CEJ</text>
+<text class="net" x="336" y="274" text-anchor="end">VBUS</text>
+<polyline class="wire" stroke-width="1.4" points="388,270 420,270 420,122.6"/>
+<polyline class="wire" stroke-width="1.4" points="388,122.6 640,122.6"/>
+<circle class="dot" cx="420" cy="122.6" r="3"/>
+<g transform="translate(450,170) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="463" y="168" text-anchor="start">C1</text>
+<text class="val" x="463" y="181" text-anchor="start">2.2u 100V</text>
+<polyline class="wire" stroke-width="1.4" points="450,194 450,202"/>
+<polyline class="sym" stroke-width="1.4" points="441,202 459,202"/>
+<polyline class="sym" stroke-width="1.4" points="444,206 456,206"/>
+<polyline class="sym" stroke-width="1.4" points="447,210 453,210"/>
+<g transform="translate(530,170) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="543" y="168" text-anchor="start">C2</text>
+<text class="val" x="543" y="181" text-anchor="start">220n 100V</text>
+<polyline class="wire" stroke-width="1.4" points="530,194 530,202"/>
+<polyline class="sym" stroke-width="1.4" points="521,202 539,202"/>
+<polyline class="sym" stroke-width="1.4" points="524,206 536,206"/>
+<polyline class="sym" stroke-width="1.4" points="527,210 533,210"/>
+<polyline class="wire" stroke-width="1.4" points="450,122.6 450,146"/>
+<circle class="dot" cx="450" cy="122.6" r="3"/>
+<polyline class="wire" stroke-width="1.4" points="530,122.6 530,146"/>
+<circle class="dot" cx="530" cy="122.6" r="3"/>
+<rect class="body" x="662" y="105" width="130" height="145.2" rx="2"/>
+<text class="ref" x="727.0" y="87" text-anchor="middle">U1</text>
+<text class="val" x="727.0" y="100" text-anchor="middle">LMR36510ADDA</text>
+<polyline class="wire" stroke-width="1.4" points="640,122.6 662,122.6"/>
+<text class="num" x="651.0" y="119.6" text-anchor="middle">2</text>
+<text class="pin" x="667" y="126.6" text-anchor="start">VIN</text>
+<polyline class="wire" stroke-width="1.4" points="640,144.6 662,144.6"/>
+<text class="num" x="651.0" y="141.6" text-anchor="middle">3</text>
+<text class="pin" x="667" y="148.6" text-anchor="start">EN</text>
+<polyline class="wire" stroke-width="1.4" points="640,188.6 662,188.6"/>
+<text class="num" x="651.0" y="185.6" text-anchor="middle">6</text>
+<text class="pin" x="667" y="192.6" text-anchor="start">VCC</text>
+<text class="net" x="636" y="192.6" text-anchor="end">U1_VCC</text>
+<polyline class="wire" stroke-width="1.4" points="640,210.6 662,210.6"/>
+<text class="num" x="651.0" y="207.6" text-anchor="middle">1,9</text>
+<text class="pin" x="667" y="214.6" text-anchor="start">PGND</text>
+<text class="gnd" x="636" y="214.6" text-anchor="end">GND</text>
+<polyline class="wire" stroke-width="1.4" points="640,232.6 662,232.6"/>
+<text class="num" x="651.0" y="229.6" text-anchor="middle">4</text>
+<text class="pin" x="667" y="236.6" text-anchor="start">PG</text>
+<text class="gnd" x="636" y="236.6" text-anchor="end">GND</text>
+<polyline class="wire" stroke-width="1.4" points="792,122.6 814,122.6"/>
+<text class="num" x="803.0" y="119.6" text-anchor="middle">7</text>
+<text class="pin" x="787" y="126.6" text-anchor="end">BOOT</text>
+<polyline class="wire" stroke-width="1.4" points="792,166.6 814,166.6"/>
+<text class="num" x="803.0" y="163.6" text-anchor="middle">8</text>
+<text class="pin" x="787" y="170.6" text-anchor="end">SW</text>
+<polyline class="wire" stroke-width="1.4" points="792,210.6 814,210.6"/>
+<text class="num" x="803.0" y="207.6" text-anchor="middle">5</text>
+<text class="pin" x="787" y="214.6" text-anchor="end">FB</text>
+<polyline class="wire" stroke-width="1.4" points="640,122.6 640,144.6"/>
+<circle class="dot" cx="640" cy="122.6" r="3"/>
+<g transform="translate(590,285) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="603" y="283" text-anchor="start">C3</text>
+<text class="val" x="603" y="296" text-anchor="start">1u 16V</text>
+<polyline class="wire" stroke-width="1.4" points="590,261 590,253"/>
+<polyline class="sym" stroke-width="2" points="582,253 598,253"/>
+<text class="net" x="590" y="248" text-anchor="middle">U1_VCC</text>
+<polyline class="wire" stroke-width="1.4" points="590,309 590,317"/>
+<polyline class="sym" stroke-width="1.4" points="581,317 599,317"/>
+<polyline class="sym" stroke-width="1.4" points="584,321 596,321"/>
+<polyline class="sym" stroke-width="1.4" points="587,325 593,325"/>
+<polyline class="wire" stroke-width="1.4" points="814,122.6 850,122.6 850,124"/>
+<polyline class="wire" stroke-width="1.4" points="850,122.6 850,122.6"/>
+<g transform="translate(850,144.6) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="863" y="142.6" text-anchor="start">C4</text>
+<text class="val" x="863" y="155.6" text-anchor="start">100n 16V</text>
+<polyline class="wire" stroke-width="1.4" points="814,166.6 930,166.6"/>
+<circle class="dot" cx="850" cy="166.6" r="3"/>
+<g transform="translate(954,166.6) rotate(0)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-18" y2="0"/><line class="wire" stroke-width="1.4" x1="18" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="1.6" d="M-18 0a6 6 0 0 1 12 0a6 6 0 0 1 12 0a6 6 0 0 1 12 0"/></g>
+<text class="ref" x="954" y="156.6" text-anchor="middle">L1</text>
+<text class="val" x="954" y="186.6" text-anchor="middle">22u</text>
+<polyline class="wire" stroke-width="1.4" points="978,166.6 1420,166.6"/>
+<g transform="translate(1010,200) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="1023" y="198" text-anchor="start">R1</text>
+<text class="val" x="1023" y="211" text-anchor="start">100k 1%</text>
+<polyline class="wire" stroke-width="1.4" points="1010,166.6 1010,176"/>
+<circle class="dot" cx="1010" cy="166.6" r="3"/>
+<polyline class="wire" stroke-width="1.4" points="1010,224 1010,246"/>
+<circle class="dot" cx="1010" cy="236" r="3"/>
+<polyline class="wire" stroke-width="1.4" points="814,210.6 880,210.6 880,236 1010,236"/>
+<g transform="translate(1010,270) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="1023" y="268" text-anchor="start">R2</text>
+<text class="val" x="1023" y="281" text-anchor="start">43.2k 1%</text>
+<polyline class="wire" stroke-width="1.4" points="1010,294 1010,302"/>
+<polyline class="sym" stroke-width="1.4" points="1001,302 1019,302"/>
+<polyline class="sym" stroke-width="1.4" points="1004,306 1016,306"/>
+<polyline class="sym" stroke-width="1.4" points="1007,310 1013,310"/>
+<g transform="translate(1110,210) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="1123" y="208" text-anchor="start">C5</text>
+<text class="val" x="1123" y="221" text-anchor="start">22u 10V</text>
+<polyline class="wire" stroke-width="1.4" points="1110,234 1110,242"/>
+<polyline class="sym" stroke-width="1.4" points="1101,242 1119,242"/>
+<polyline class="sym" stroke-width="1.4" points="1104,246 1116,246"/>
+<polyline class="sym" stroke-width="1.4" points="1107,250 1113,250"/>
+<polyline class="wire" stroke-width="1.4" points="1110,166.6 1110,186"/>
+<circle class="dot" cx="1110" cy="166.6" r="3"/>
+<g transform="translate(1200,210) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="1213" y="208" text-anchor="start">C6</text>
+<text class="val" x="1213" y="221" text-anchor="start">22u 10V</text>
+<polyline class="wire" stroke-width="1.4" points="1200,234 1200,242"/>
+<polyline class="sym" stroke-width="1.4" points="1191,242 1209,242"/>
+<polyline class="sym" stroke-width="1.4" points="1194,246 1206,246"/>
+<polyline class="sym" stroke-width="1.4" points="1197,250 1203,250"/>
+<polyline class="wire" stroke-width="1.4" points="1200,166.6 1200,186"/>
+<circle class="dot" cx="1200" cy="166.6" r="3"/>
+<g transform="translate(1290,210) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="1303" y="208" text-anchor="start">C7</text>
+<text class="val" x="1303" y="221" text-anchor="start">22u 10V</text>
+<polyline class="wire" stroke-width="1.4" points="1290,234 1290,242"/>
+<polyline class="sym" stroke-width="1.4" points="1281,242 1299,242"/>
+<polyline class="sym" stroke-width="1.4" points="1284,246 1296,246"/>
+<polyline class="sym" stroke-width="1.4" points="1287,250 1293,250"/>
+<polyline class="wire" stroke-width="1.4" points="1290,166.6 1290,186"/>
+<circle class="dot" cx="1290" cy="166.6" r="3"/>
+<polyline class="wire" stroke-width="1.4" points="1370,166.6 1370,158.6"/>
+<polyline class="sym" stroke-width="2" points="1362,158.6 1378,158.6"/>
+<text class="net" x="1370" y="153.6" text-anchor="middle">+3V3</text>
+<circle class="dot" cx="1370" cy="166.6" r="3"/>
+<g transform="translate(1444,166.6) rotate(0)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-12" y2="0"/><line class="wire" stroke-width="1.4" x1="12" y1="0" x2="24" y2="0"/><rect class="fill" x="-12" y="-5" width="24" height="10"/></g>
+<text class="ref" x="1444" y="156.6" text-anchor="middle">FB1</text>
+<text class="val" x="1444" y="186.6" text-anchor="middle">600R</text>
+<polyline class="wire" stroke-width="1.4" points="1468,166.6 1600,166.6"/>
+<polyline class="wire" stroke-width="1.4" points="1600,166.6 1600,158.6"/>
+<polyline class="sym" stroke-width="2" points="1592,158.6 1608,158.6"/>
+<text class="net" x="1600" y="153.6" text-anchor="middle">+3V3A</text>
+<g transform="translate(1530,210) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="1543" y="208" text-anchor="start">C8</text>
+<text class="val" x="1543" y="221" text-anchor="start">10u 10V</text>
+<polyline class="wire" stroke-width="1.4" points="1530,234 1530,242"/>
+<polyline class="sym" stroke-width="1.4" points="1521,242 1539,242"/>
+<polyline class="sym" stroke-width="1.4" points="1524,246 1536,246"/>
+<polyline class="sym" stroke-width="1.4" points="1527,250 1533,250"/>
+<polyline class="wire" stroke-width="1.4" points="1530,166.6 1530,186"/>
+<circle class="dot" cx="1530" cy="166.6" r="3"/>
+<g transform="translate(70,262) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="83" y="260" text-anchor="start">R3</text>
+<text class="val" x="83" y="273" text-anchor="start">150k 1%</text>
+<polyline class="wire" stroke-width="1.4" points="70,238 70,230"/>
+<polyline class="sym" stroke-width="2" points="62,230 78,230"/>
+<text class="net" x="70" y="225" text-anchor="middle">VIN</text>
+<text class="net" x="70" y="299" text-anchor="middle">VIN_SENSE</text>
+<g transform="translate(150,272) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="163" y="270" text-anchor="start">R4</text>
+<text class="val" x="163" y="283" text-anchor="start">10k 1%</text>
+<polyline class="wire" stroke-width="1.4" points="150,248 150,240"/>
+<polyline class="sym" stroke-width="2" points="142,240 158,240"/>
+<text class="net" x="150" y="235" text-anchor="middle">VIN_SENSE</text>
+<polyline class="wire" stroke-width="1.4" points="150,296 150,304"/>
+<polyline class="sym" stroke-width="1.4" points="141,304 159,304"/>
+<polyline class="sym" stroke-width="1.4" points="144,308 156,308"/>
+<polyline class="sym" stroke-width="1.4" points="147,312 153,312"/>
+<g transform="translate(230,282) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="243" y="280" text-anchor="start">C9</text>
+<text class="val" x="243" y="293" text-anchor="start">100n</text>
+<polyline class="wire" stroke-width="1.4" points="230,258 230,250"/>
+<polyline class="sym" stroke-width="2" points="222,250 238,250"/>
+<text class="net" x="230" y="245" text-anchor="middle">VIN_SENSE</text>
+<polyline class="wire" stroke-width="1.4" points="230,306 230,314"/>
+<polyline class="sym" stroke-width="1.4" points="221,314 239,314"/>
+<polyline class="sym" stroke-width="1.4" points="224,318 236,318"/>
+<polyline class="sym" stroke-width="1.4" points="227,322 233,322"/>
+<rect class="block" x="20" y="365" width="500" height="815" rx="6"/>
+<text class="title" x="34" y="389" text-anchor="start">2. CAN FD, USB-C and motor link</text>
+<rect class="body" x="130" y="435" width="100" height="101.19999999999999" rx="2"/>
+<text class="ref" x="180.0" y="417" text-anchor="middle">U2</text>
+<text class="val" x="180.0" y="430" text-anchor="middle">TCAN3413</text>
+<polyline class="wire" stroke-width="1.4" points="108,452.6 130,452.6"/>
+<text class="num" x="119.0" y="449.6" text-anchor="middle">1</text>
+<text class="pin" x="135" y="456.6" text-anchor="start">TXD</text>
+<text class="net" x="104" y="456.6" text-anchor="end">CAN_TX</text>
+<polyline class="wire" stroke-width="1.4" points="108,474.6 130,474.6"/>
+<text class="num" x="119.0" y="471.6" text-anchor="middle">4</text>
+<text class="pin" x="135" y="478.6" text-anchor="start">RXD</text>
+<text class="net" x="104" y="478.6" text-anchor="end">CAN_RX</text>
+<polyline class="wire" stroke-width="1.4" points="108,496.6 130,496.6"/>
+<text class="num" x="119.0" y="493.6" text-anchor="middle">8</text>
+<text class="pin" x="135" y="500.6" text-anchor="start">STB</text>
+<text class="net" x="104" y="500.6" text-anchor="end">CAN_STB</text>
+<polyline class="wire" stroke-width="1.4" points="108,518.6 130,518.6"/>
+<text class="num" x="119.0" y="515.6" text-anchor="middle">2</text>
+<text class="pin" x="135" y="522.6" text-anchor="start">GND</text>
+<text class="gnd" x="104" y="522.6" text-anchor="end">GND</text>
+<polyline class="wire" stroke-width="1.4" points="230,452.6 252,452.6"/>
+<text class="num" x="241.0" y="449.6" text-anchor="middle">3</text>
+<text class="pin" x="225" y="456.6" text-anchor="end">VCC</text>
+<text class="net" x="256" y="456.6" text-anchor="start">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="230,474.6 252,474.6"/>
+<text class="num" x="241.0" y="471.6" text-anchor="middle">5</text>
+<text class="pin" x="225" y="478.6" text-anchor="end">VIO</text>
+<text class="net" x="256" y="478.6" text-anchor="start">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="230,496.6 252,496.6"/>
+<text class="num" x="241.0" y="493.6" text-anchor="middle">7</text>
+<text class="pin" x="225" y="500.6" text-anchor="end">CANH</text>
+<text class="net" x="256" y="500.6" text-anchor="start">CANH</text>
+<polyline class="wire" stroke-width="1.4" points="230,518.6 252,518.6"/>
+<text class="num" x="241.0" y="515.6" text-anchor="middle">6</text>
+<text class="pin" x="225" y="522.6" text-anchor="end">CANL</text>
+<text class="net" x="256" y="522.6" text-anchor="start">CANL</text>
+<g transform="translate(340,455) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="353" y="453" text-anchor="start">C10</text>
+<text class="val" x="353" y="466" text-anchor="start">100n</text>
+<polyline class="wire" stroke-width="1.4" points="340,431 340,423"/>
+<polyline class="sym" stroke-width="2" points="332,423 348,423"/>
+<text class="net" x="340" y="418" text-anchor="middle">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="340,479 340,487"/>
+<polyline class="sym" stroke-width="1.4" points="331,487 349,487"/>
+<polyline class="sym" stroke-width="1.4" points="334,491 346,491"/>
+<polyline class="sym" stroke-width="1.4" points="337,495 343,495"/>
+<g transform="translate(430,455) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="443" y="453" text-anchor="start">C11</text>
+<text class="val" x="443" y="466" text-anchor="start">100n</text>
+<polyline class="wire" stroke-width="1.4" points="430,431 430,423"/>
+<polyline class="sym" stroke-width="2" points="422,423 438,423"/>
+<text class="net" x="430" y="418" text-anchor="middle">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="430,479 430,487"/>
+<polyline class="sym" stroke-width="1.4" points="421,487 439,487"/>
+<polyline class="sym" stroke-width="1.4" points="424,491 436,491"/>
+<polyline class="sym" stroke-width="1.4" points="427,495 433,495"/>
+<g transform="translate(110,605) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="123" y="603" text-anchor="start">R5</text>
+<text class="val" x="123" y="616" text-anchor="start">120R</text>
+<polyline class="wire" stroke-width="1.4" points="110,581 110,573"/>
+<polyline class="sym" stroke-width="2" points="102,573 118,573"/>
+<text class="net" x="110" y="568" text-anchor="middle">CANH</text>
+<text class="net" x="110" y="642" text-anchor="middle">CAN_TERM</text>
+<g transform="translate(220,605) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-9" y2="0"/><line class="wire" stroke-width="1.4" x1="9" y1="0" x2="24" y2="0"/><path class="body" d="M-2-7a7 7 0 0 0 0 14ZM2-7a7 7 0 0 1 0 14Z"/></g>
+<text class="ref" x="233" y="603" text-anchor="start">JP1</text>
+<text class="val" x="233" y="616" text-anchor="start">Terminate</text>
+<polyline class="wire" stroke-width="1.4" points="220,581 220,573"/>
+<polyline class="sym" stroke-width="2" points="212,573 228,573"/>
+<text class="net" x="220" y="568" text-anchor="middle">CAN_TERM</text>
+<text class="net" x="220" y="642" text-anchor="middle">CANL</text>
+<rect class="body" x="350" y="585" width="70" height="57.2" rx="2"/>
+<text class="ref" x="385.0" y="567" text-anchor="middle">D4</text>
+<text class="val" x="385.0" y="580" text-anchor="middle">NUP2105L</text>
+<polyline class="wire" stroke-width="1.4" points="328,602.6 350,602.6"/>
+<text class="num" x="339.0" y="599.6" text-anchor="middle">1</text>
+<text class="pin" x="355" y="606.6" text-anchor="start">K1</text>
+<text class="net" x="324" y="606.6" text-anchor="end">CANH</text>
+<polyline class="wire" stroke-width="1.4" points="328,624.6 350,624.6"/>
+<text class="num" x="339.0" y="621.6" text-anchor="middle">2</text>
+<text class="pin" x="355" y="628.6" text-anchor="start">K2</text>
+<text class="net" x="324" y="628.6" text-anchor="end">CANL</text>
+<polyline class="wire" stroke-width="1.4" points="420,602.6 442,602.6"/>
+<text class="num" x="431.0" y="599.6" text-anchor="middle">3</text>
+<text class="pin" x="415" y="606.6" text-anchor="end">A</text>
+<text class="gnd" x="446" y="606.6" text-anchor="start">GND</text>
+<rect class="body" x="50" y="720" width="90" height="189.2" rx="2"/>
+<text class="ref" x="95.0" y="702" text-anchor="middle">J2</text>
+<text class="val" x="95.0" y="715" text-anchor="middle">USB-C</text>
+<polyline class="wire" stroke-width="1.4" points="140,737.6 224,737.6"/>
+<text class="num" x="182.0" y="734.6" text-anchor="middle">A4,A9,B4,B9</text>
+<text class="pin" x="135" y="741.6" text-anchor="end">VBUS</text>
+<text class="net" x="228" y="741.6" text-anchor="start">VBUS</text>
+<polyline class="wire" stroke-width="1.4" points="140,759.6 224,759.6"/>
+<text class="num" x="182.0" y="756.6" text-anchor="middle">A5</text>
+<text class="pin" x="135" y="763.6" text-anchor="end">CC1</text>
+<text class="net" x="228" y="763.6" text-anchor="start">CC1</text>
+<polyline class="wire" stroke-width="1.4" points="140,781.6 224,781.6"/>
+<text class="num" x="182.0" y="778.6" text-anchor="middle">B5</text>
+<text class="pin" x="135" y="785.6" text-anchor="end">CC2</text>
+<text class="net" x="228" y="785.6" text-anchor="start">CC2</text>
+<polyline class="wire" stroke-width="1.4" points="140,803.6 224,803.6"/>
+<text class="num" x="182.0" y="800.6" text-anchor="middle">A6,B6</text>
+<text class="pin" x="135" y="807.6" text-anchor="end">D+</text>
+<text class="net" x="228" y="807.6" text-anchor="start">USB_DP_C</text>
+<polyline class="wire" stroke-width="1.4" points="140,825.6 224,825.6"/>
+<text class="num" x="182.0" y="822.6" text-anchor="middle">A7,B7</text>
+<text class="pin" x="135" y="829.6" text-anchor="end">D-</text>
+<text class="net" x="228" y="829.6" text-anchor="start">USB_DM_C</text>
+<polyline class="wire" stroke-width="1.4" points="140,847.6 224,847.6"/>
+<text class="num" x="182.0" y="844.6" text-anchor="middle">A8</text>
+<text class="pin" x="135" y="851.6" text-anchor="end">SBU1</text>
+<polyline class="nc" stroke-width="1.4" points="220,843.6 228,851.6"/>
+<polyline class="nc" stroke-width="1.4" points="220,851.6 228,843.6"/>
+<polyline class="wire" stroke-width="1.4" points="140,869.6 224,869.6"/>
+<text class="num" x="182.0" y="866.6" text-anchor="middle">B8</text>
+<text class="pin" x="135" y="873.6" text-anchor="end">SBU2</text>
+<polyline class="nc" stroke-width="1.4" points="220,865.6 228,873.6"/>
+<polyline class="nc" stroke-width="1.4" points="220,873.6 228,865.6"/>
+<polyline class="wire" stroke-width="1.4" points="140,891.6 224,891.6"/>
+<text class="num" x="182.0" y="888.6" text-anchor="middle">A1,A12,B1,B12,SH</text>
+<text class="pin" x="135" y="895.6" text-anchor="end">GND</text>
+<text class="gnd" x="228" y="895.6" text-anchor="start">GND</text>
+<g transform="translate(320,745) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="333" y="743" text-anchor="start">R6</text>
+<text class="val" x="333" y="756" text-anchor="start">5.1k 1%</text>
+<polyline class="wire" stroke-width="1.4" points="320,721 320,713"/>
+<polyline class="sym" stroke-width="2" points="312,713 328,713"/>
+<text class="net" x="320" y="708" text-anchor="middle">CC1</text>
+<polyline class="wire" stroke-width="1.4" points="320,769 320,777"/>
+<polyline class="sym" stroke-width="1.4" points="311,777 329,777"/>
+<polyline class="sym" stroke-width="1.4" points="314,781 326,781"/>
+<polyline class="sym" stroke-width="1.4" points="317,785 323,785"/>
+<g transform="translate(410,745) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="423" y="743" text-anchor="start">R7</text>
+<text class="val" x="423" y="756" text-anchor="start">5.1k 1%</text>
+<polyline class="wire" stroke-width="1.4" points="410,721 410,713"/>
+<polyline class="sym" stroke-width="2" points="402,713 418,713"/>
+<text class="net" x="410" y="708" text-anchor="middle">CC2</text>
+<polyline class="wire" stroke-width="1.4" points="410,769 410,777"/>
+<polyline class="sym" stroke-width="1.4" points="401,777 419,777"/>
+<polyline class="sym" stroke-width="1.4" points="404,781 416,781"/>
+<polyline class="sym" stroke-width="1.4" points="407,785 413,785"/>
+<rect class="body" x="330" y="850" width="90" height="79.2" rx="2"/>
+<text class="ref" x="375.0" y="832" text-anchor="middle">U3</text>
+<text class="val" x="375.0" y="845" text-anchor="middle">USBLC6-2SC6</text>
+<polyline class="wire" stroke-width="1.4" points="308,867.6 330,867.6"/>
+<text class="num" x="319.0" y="864.6" text-anchor="middle">1</text>
+<text class="pin" x="335" y="871.6" text-anchor="start">IO1</text>
+<text class="net" x="304" y="871.6" text-anchor="end">USB_DP_C</text>
+<polyline class="wire" stroke-width="1.4" points="308,889.6 330,889.6"/>
+<text class="num" x="319.0" y="886.6" text-anchor="middle">2</text>
+<text class="pin" x="335" y="893.6" text-anchor="start">GND</text>
+<text class="gnd" x="304" y="893.6" text-anchor="end">GND</text>
+<polyline class="wire" stroke-width="1.4" points="308,911.6 330,911.6"/>
+<text class="num" x="319.0" y="908.6" text-anchor="middle">3</text>
+<text class="pin" x="335" y="915.6" text-anchor="start">IO2</text>
+<text class="net" x="304" y="915.6" text-anchor="end">USB_DM_C</text>
+<polyline class="wire" stroke-width="1.4" points="420,867.6 442,867.6"/>
+<text class="num" x="431.0" y="864.6" text-anchor="middle">6</text>
+<text class="pin" x="415" y="871.6" text-anchor="end">IO1</text>
+<text class="net" x="446" y="871.6" text-anchor="start">USB_DP</text>
+<polyline class="wire" stroke-width="1.4" points="420,889.6 442,889.6"/>
+<text class="num" x="431.0" y="886.6" text-anchor="middle">5</text>
+<text class="pin" x="415" y="893.6" text-anchor="end">VBUS</text>
+<text class="net" x="446" y="893.6" text-anchor="start">VBUS</text>
+<polyline class="wire" stroke-width="1.4" points="420,911.6 442,911.6"/>
+<text class="num" x="431.0" y="908.6" text-anchor="middle">4</text>
+<text class="pin" x="415" y="915.6" text-anchor="end">IO2</text>
+<text class="net" x="446" y="915.6" text-anchor="start">USB_DM</text>
+<rect class="body" x="50" y="1000" width="80" height="123.19999999999999" rx="2"/>
+<text class="ref" x="90.0" y="982" text-anchor="middle">J3</text>
+<text class="val" x="90.0" y="995" text-anchor="middle">JST-GH 4</text>
+<polyline class="wire" stroke-width="1.4" points="130,1017.6 152,1017.6"/>
+<text class="num" x="141.0" y="1014.6" text-anchor="middle">1</text>
+<text class="pin" x="125" y="1021.6" text-anchor="end">3V3</text>
+<text class="net" x="156" y="1021.6" text-anchor="start">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="130,1039.6 152,1039.6"/>
+<text class="num" x="141.0" y="1036.6" text-anchor="middle">2</text>
+<text class="pin" x="125" y="1043.6" text-anchor="end">GRIP_OK</text>
+<text class="net" x="156" y="1043.6" text-anchor="start">GRIP_OK</text>
+<polyline class="wire" stroke-width="1.4" points="130,1061.6 152,1061.6"/>
+<text class="num" x="141.0" y="1058.6" text-anchor="middle">3</text>
+<text class="pin" x="125" y="1065.6" text-anchor="end">CLOSING</text>
+<text class="net" x="156" y="1065.6" text-anchor="start">CLOSING</text>
+<polyline class="wire" stroke-width="1.4" points="130,1083.6 152,1083.6"/>
+<text class="num" x="141.0" y="1080.6" text-anchor="middle">4</text>
+<text class="pin" x="125" y="1087.6" text-anchor="end">GND</text>
+<text class="gnd" x="156" y="1087.6" text-anchor="start">GND</text>
+<polyline class="wire" stroke-width="1.4" points="130,1105.6 152,1105.6"/>
+<text class="num" x="141.0" y="1102.6" text-anchor="middle">MP</text>
+<text class="pin" x="125" y="1109.6" text-anchor="end">shell</text>
+<text class="gnd" x="156" y="1109.6" text-anchor="start">GND</text>
+<rect class="body" x="330" y="975" width="60" height="57.2" rx="2"/>
+<text class="ref" x="360.0" y="957" text-anchor="middle">Q1</text>
+<text class="val" x="360.0" y="970" text-anchor="middle">2N7002</text>
+<polyline class="wire" stroke-width="1.4" points="308,992.6 330,992.6"/>
+<text class="num" x="319.0" y="989.6" text-anchor="middle">1</text>
+<text class="pin" x="335" y="996.6" text-anchor="start">G</text>
+<text class="net" x="304" y="996.6" text-anchor="end">GRIP_DRV</text>
+<polyline class="wire" stroke-width="1.4" points="308,1014.6 330,1014.6"/>
+<text class="num" x="319.0" y="1011.6" text-anchor="middle">2</text>
+<text class="pin" x="335" y="1018.6" text-anchor="start">S</text>
+<text class="gnd" x="304" y="1018.6" text-anchor="end">GND</text>
+<polyline class="wire" stroke-width="1.4" points="390,992.6 412,992.6"/>
+<text class="num" x="401.0" y="989.6" text-anchor="middle">3</text>
+<text class="pin" x="385" y="996.6" text-anchor="end">D</text>
+<text class="net" x="416" y="996.6" text-anchor="start">GRIP_OK</text>
+<g transform="translate(290,1115) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="303" y="1113" text-anchor="start">R8</text>
+<text class="val" x="303" y="1126" text-anchor="start">100k</text>
+<polyline class="wire" stroke-width="1.4" points="290,1091 290,1083"/>
+<polyline class="sym" stroke-width="2" points="282,1083 298,1083"/>
+<text class="net" x="290" y="1078" text-anchor="middle">GRIP_DRV</text>
+<polyline class="wire" stroke-width="1.4" points="290,1139 290,1147"/>
+<polyline class="sym" stroke-width="1.4" points="281,1147 299,1147"/>
+<polyline class="sym" stroke-width="1.4" points="284,1151 296,1151"/>
+<polyline class="sym" stroke-width="1.4" points="287,1155 293,1155"/>
+<g transform="translate(390,1095) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="403" y="1093" text-anchor="start">R9</text>
+<text class="val" x="403" y="1106" text-anchor="start">10k</text>
+<polyline class="wire" stroke-width="1.4" points="390,1071 390,1063"/>
+<polyline class="sym" stroke-width="2" points="382,1063 398,1063"/>
+<text class="net" x="390" y="1058" text-anchor="middle">CLOSING</text>
+<text class="net" x="390" y="1132" text-anchor="middle">CLOSING_MCU</text>
+<g transform="translate(475,1105) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="488" y="1103" text-anchor="start">R10</text>
+<text class="val" x="488" y="1116" text-anchor="start">100k</text>
+<polyline class="wire" stroke-width="1.4" points="475,1081 475,1073"/>
+<polyline class="sym" stroke-width="2" points="467,1073 483,1073"/>
+<text class="net" x="475" y="1068" text-anchor="middle">CLOSING_MCU</text>
+<polyline class="wire" stroke-width="1.4" points="475,1129 475,1137"/>
+<polyline class="sym" stroke-width="1.4" points="466,1137 484,1137"/>
+<polyline class="sym" stroke-width="1.4" points="469,1141 481,1141"/>
+<polyline class="sym" stroke-width="1.4" points="472,1145 478,1145"/>
+<rect class="block" x="535" y="365" width="590" height="815" rx="6"/>
+<text class="title" x="549" y="389" text-anchor="start">3. Microcontroller</text>
+<rect class="body" x="720" y="435" width="210" height="392.0" rx="2"/>
+<text class="ref" x="825.0" y="417" text-anchor="middle">U4</text>
+<text class="val" x="825.0" y="430" text-anchor="middle">STM32G474CBU6</text>
+<polyline class="wire" stroke-width="1.4" points="680,451.0 720,451.0"/>
+<text class="num" x="700.0" y="448.0" text-anchor="middle">1</text>
+<text class="pin" x="725" y="455.0" text-anchor="start">VBAT</text>
+<text class="net" x="676" y="455.0" text-anchor="end">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="680,471.0 720,471.0"/>
+<text class="num" x="700.0" y="468.0" text-anchor="middle">23,35,48</text>
+<text class="pin" x="725" y="475.0" text-anchor="start">VDD</text>
+<text class="net" x="676" y="475.0" text-anchor="end">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="680,491.0 720,491.0"/>
+<text class="num" x="700.0" y="488.0" text-anchor="middle">21</text>
+<text class="pin" x="725" y="495.0" text-anchor="start">VDDA</text>
+<text class="net" x="676" y="495.0" text-anchor="end">+3V3A</text>
+<polyline class="wire" stroke-width="1.4" points="680,511.0 720,511.0"/>
+<text class="num" x="700.0" y="508.0" text-anchor="middle">20</text>
+<text class="pin" x="725" y="515.0" text-anchor="start">VREF+</text>
+<text class="net" x="676" y="515.0" text-anchor="end">+3V3A</text>
+<polyline class="wire" stroke-width="1.4" points="680,531.0 720,531.0"/>
+<text class="num" x="700.0" y="528.0" text-anchor="middle">49</text>
+<text class="pin" x="725" y="535.0" text-anchor="start">VSS</text>
+<text class="gnd" x="676" y="535.0" text-anchor="end">GND</text>
+<polyline class="wire" stroke-width="1.4" points="680,571.0 720,571.0"/>
+<text class="num" x="700.0" y="568.0" text-anchor="middle">5</text>
+<text class="pin" x="725" y="575.0" text-anchor="start">PF0</text>
+<text class="net" x="676" y="575.0" text-anchor="end">OSC_IN</text>
+<polyline class="wire" stroke-width="1.4" points="680,591.0 720,591.0"/>
+<text class="num" x="700.0" y="588.0" text-anchor="middle">6</text>
+<text class="pin" x="725" y="595.0" text-anchor="start">PF1</text>
+<text class="net" x="676" y="595.0" text-anchor="end">OSC_OUT</text>
+<polyline class="wire" stroke-width="1.4" points="680,611.0 720,611.0"/>
+<text class="num" x="700.0" y="608.0" text-anchor="middle">7</text>
+<text class="pin" x="725" y="615.0" text-anchor="start">NRST</text>
+<text class="net" x="676" y="615.0" text-anchor="end">NRST</text>
+<polyline class="wire" stroke-width="1.4" points="680,631.0 720,631.0"/>
+<text class="num" x="700.0" y="628.0" text-anchor="middle">46</text>
+<text class="pin" x="725" y="635.0" text-anchor="start">PB8/BOOT0</text>
+<text class="net" x="676" y="635.0" text-anchor="end">BOOT0</text>
+<polyline class="wire" stroke-width="1.4" points="680,671.0 720,671.0"/>
+<text class="num" x="700.0" y="668.0" text-anchor="middle">44</text>
+<text class="pin" x="725" y="675.0" text-anchor="start">PB6</text>
+<text class="net" x="676" y="675.0" text-anchor="end">CAN_TX</text>
+<polyline class="wire" stroke-width="1.4" points="680,691.0 720,691.0"/>
+<text class="num" x="700.0" y="688.0" text-anchor="middle">43</text>
+<text class="pin" x="725" y="695.0" text-anchor="start">PB5</text>
+<text class="net" x="676" y="695.0" text-anchor="end">CAN_RX</text>
+<polyline class="wire" stroke-width="1.4" points="680,711.0 720,711.0"/>
+<text class="num" x="700.0" y="708.0" text-anchor="middle">40</text>
+<text class="pin" x="725" y="715.0" text-anchor="start">PC11</text>
+<text class="net" x="676" y="715.0" text-anchor="end">CAN_STB</text>
+<polyline class="wire" stroke-width="1.4" points="680,731.0 720,731.0"/>
+<text class="num" x="700.0" y="728.0" text-anchor="middle">34</text>
+<text class="pin" x="725" y="735.0" text-anchor="start">PA12</text>
+<text class="net" x="676" y="735.0" text-anchor="end">USB_DP</text>
+<polyline class="wire" stroke-width="1.4" points="680,751.0 720,751.0"/>
+<text class="num" x="700.0" y="748.0" text-anchor="middle">33</text>
+<text class="pin" x="725" y="755.0" text-anchor="start">PA11</text>
+<text class="net" x="676" y="755.0" text-anchor="end">USB_DM</text>
+<polyline class="wire" stroke-width="1.4" points="680,771.0 720,771.0"/>
+<text class="num" x="700.0" y="768.0" text-anchor="middle">18</text>
+<text class="pin" x="725" y="775.0" text-anchor="start">PB1</text>
+<text class="net" x="676" y="775.0" text-anchor="end">GRIP_DRV</text>
+<polyline class="wire" stroke-width="1.4" points="680,791.0 720,791.0"/>
+<text class="num" x="700.0" y="788.0" text-anchor="middle">39</text>
+<text class="pin" x="725" y="795.0" text-anchor="start">PC10</text>
+<text class="net" x="676" y="795.0" text-anchor="end">CLOSING_MCU</text>
+<polyline class="wire" stroke-width="1.4" points="680,811.0 720,811.0"/>
+<text class="num" x="700.0" y="808.0" text-anchor="middle">10</text>
+<text class="pin" x="725" y="815.0" text-anchor="start">PA2</text>
+<text class="net" x="676" y="815.0" text-anchor="end">VIN_SENSE</text>
+<polyline class="wire" stroke-width="1.4" points="930,451.0 970,451.0"/>
+<text class="num" x="950.0" y="448.0" text-anchor="middle">12</text>
+<text class="pin" x="925" y="455.0" text-anchor="end">PA4</text>
+<text class="net" x="974" y="455.0" text-anchor="start">ADC_CS</text>
+<polyline class="wire" stroke-width="1.4" points="930,471.0 970,471.0"/>
+<text class="num" x="950.0" y="468.0" text-anchor="middle">13</text>
+<text class="pin" x="925" y="475.0" text-anchor="end">PA5</text>
+<text class="net" x="974" y="475.0" text-anchor="start">ADC_SCK</text>
+<polyline class="wire" stroke-width="1.4" points="930,491.0 970,491.0"/>
+<text class="num" x="950.0" y="488.0" text-anchor="middle">14</text>
+<text class="pin" x="925" y="495.0" text-anchor="end">PA6</text>
+<text class="net" x="974" y="495.0" text-anchor="start">ADC_MISO</text>
+<polyline class="wire" stroke-width="1.4" points="930,511.0 970,511.0"/>
+<text class="num" x="950.0" y="508.0" text-anchor="middle">15</text>
+<text class="pin" x="925" y="515.0" text-anchor="end">PA7</text>
+<text class="net" x="974" y="515.0" text-anchor="start">ADC_MOSI</text>
+<polyline class="wire" stroke-width="1.4" points="930,531.0 970,531.0"/>
+<text class="num" x="950.0" y="528.0" text-anchor="middle">17</text>
+<text class="pin" x="925" y="535.0" text-anchor="end">PB0</text>
+<text class="net" x="974" y="535.0" text-anchor="start">ADC_DRDY</text>
+<polyline class="wire" stroke-width="1.4" points="930,551.0 970,551.0"/>
+<text class="num" x="950.0" y="548.0" text-anchor="middle">25</text>
+<text class="pin" x="925" y="555.0" text-anchor="end">PB12</text>
+<text class="net" x="974" y="555.0" text-anchor="start">IMU_CS</text>
+<polyline class="wire" stroke-width="1.4" points="930,571.0 970,571.0"/>
+<text class="num" x="950.0" y="568.0" text-anchor="middle">26</text>
+<text class="pin" x="925" y="575.0" text-anchor="end">PB13</text>
+<text class="net" x="974" y="575.0" text-anchor="start">IMU_SCK</text>
+<polyline class="wire" stroke-width="1.4" points="930,591.0 970,591.0"/>
+<text class="num" x="950.0" y="588.0" text-anchor="middle">27</text>
+<text class="pin" x="925" y="595.0" text-anchor="end">PB14</text>
+<text class="net" x="974" y="595.0" text-anchor="start">IMU_MISO</text>
+<polyline class="wire" stroke-width="1.4" points="930,611.0 970,611.0"/>
+<text class="num" x="950.0" y="608.0" text-anchor="middle">28</text>
+<text class="pin" x="925" y="615.0" text-anchor="end">PB15</text>
+<text class="net" x="974" y="615.0" text-anchor="start">IMU_MOSI</text>
+<polyline class="wire" stroke-width="1.4" points="930,631.0 970,631.0"/>
+<text class="num" x="950.0" y="628.0" text-anchor="middle">22</text>
+<text class="pin" x="925" y="635.0" text-anchor="end">PB10</text>
+<text class="net" x="974" y="635.0" text-anchor="start">IMU_INT</text>
+<polyline class="wire" stroke-width="1.4" points="930,651.0 970,651.0"/>
+<text class="num" x="950.0" y="648.0" text-anchor="middle">31</text>
+<text class="pin" x="925" y="655.0" text-anchor="end">PA9</text>
+<text class="net" x="974" y="655.0" text-anchor="start">SCL</text>
+<polyline class="wire" stroke-width="1.4" points="930,671.0 970,671.0"/>
+<text class="num" x="950.0" y="668.0" text-anchor="middle">30</text>
+<text class="pin" x="925" y="675.0" text-anchor="end">PA8</text>
+<text class="net" x="974" y="675.0" text-anchor="start">SDA</text>
+<polyline class="wire" stroke-width="1.4" points="930,691.0 970,691.0"/>
+<text class="num" x="950.0" y="688.0" text-anchor="middle">32</text>
+<text class="pin" x="925" y="695.0" text-anchor="end">PA10</text>
+<text class="net" x="974" y="695.0" text-anchor="start">TOF_XSHUT</text>
+<polyline class="wire" stroke-width="1.4" points="930,711.0 970,711.0"/>
+<text class="num" x="950.0" y="708.0" text-anchor="middle">24</text>
+<text class="pin" x="925" y="715.0" text-anchor="end">PB11</text>
+<text class="net" x="974" y="715.0" text-anchor="start">TOF_INT</text>
+<polyline class="wire" stroke-width="1.4" points="930,731.0 970,731.0"/>
+<text class="num" x="950.0" y="728.0" text-anchor="middle">36</text>
+<text class="pin" x="925" y="735.0" text-anchor="end">PA13</text>
+<text class="net" x="974" y="735.0" text-anchor="start">SWDIO</text>
+<polyline class="wire" stroke-width="1.4" points="930,751.0 970,751.0"/>
+<text class="num" x="950.0" y="748.0" text-anchor="middle">37</text>
+<text class="pin" x="925" y="755.0" text-anchor="end">PA14</text>
+<text class="net" x="974" y="755.0" text-anchor="start">SWCLK</text>
+<polyline class="wire" stroke-width="1.4" points="930,771.0 970,771.0"/>
+<text class="num" x="950.0" y="768.0" text-anchor="middle">41</text>
+<text class="pin" x="925" y="775.0" text-anchor="end">PB3</text>
+<text class="net" x="974" y="775.0" text-anchor="start">SWO</text>
+<polyline class="wire" stroke-width="1.4" points="930,791.0 970,791.0"/>
+<text class="num" x="950.0" y="788.0" text-anchor="middle">8</text>
+<text class="pin" x="925" y="795.0" text-anchor="end">PA0</text>
+<text class="net" x="974" y="795.0" text-anchor="start">LED_STAT</text>
+<polyline class="wire" stroke-width="1.4" points="930,811.0 970,811.0"/>
+<text class="num" x="950.0" y="808.0" text-anchor="middle">9</text>
+<text class="pin" x="925" y="815.0" text-anchor="end">PA1</text>
+<text class="net" x="974" y="815.0" text-anchor="start">LED_GRIP</text>
+<text class="val" x="825" y="842" text-anchor="middle">Spare, unconnected: PC13, PC14, PC15, PA3, PC4, PB2, PC6, PA15, PB4, PB7, PB9</text>
+<g transform="translate(575,900) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="588" y="898" text-anchor="start">C12</text>
+<text class="val" x="588" y="911" text-anchor="start">100n</text>
+<polyline class="wire" stroke-width="1.4" points="575,876 575,868"/>
+<polyline class="sym" stroke-width="2" points="567,868 583,868"/>
+<text class="net" x="575" y="863" text-anchor="middle">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="575,924 575,932"/>
+<polyline class="sym" stroke-width="1.4" points="566,932 584,932"/>
+<polyline class="sym" stroke-width="1.4" points="569,936 581,936"/>
+<polyline class="sym" stroke-width="1.4" points="572,940 578,940"/>
+<g transform="translate(653,900) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="666" y="898" text-anchor="start">C13</text>
+<text class="val" x="666" y="911" text-anchor="start">100n</text>
+<polyline class="wire" stroke-width="1.4" points="653,876 653,868"/>
+<polyline class="sym" stroke-width="2" points="645,868 661,868"/>
+<text class="net" x="653" y="863" text-anchor="middle">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="653,924 653,932"/>
+<polyline class="sym" stroke-width="1.4" points="644,932 662,932"/>
+<polyline class="sym" stroke-width="1.4" points="647,936 659,936"/>
+<polyline class="sym" stroke-width="1.4" points="650,940 656,940"/>
+<g transform="translate(731,900) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="744" y="898" text-anchor="start">C14</text>
+<text class="val" x="744" y="911" text-anchor="start">100n</text>
+<polyline class="wire" stroke-width="1.4" points="731,876 731,868"/>
+<polyline class="sym" stroke-width="2" points="723,868 739,868"/>
+<text class="net" x="731" y="863" text-anchor="middle">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="731,924 731,932"/>
+<polyline class="sym" stroke-width="1.4" points="722,932 740,932"/>
+<polyline class="sym" stroke-width="1.4" points="725,936 737,936"/>
+<polyline class="sym" stroke-width="1.4" points="728,940 734,940"/>
+<g transform="translate(809,900) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="822" y="898" text-anchor="start">C15</text>
+<text class="val" x="822" y="911" text-anchor="start">100n</text>
+<polyline class="wire" stroke-width="1.4" points="809,876 809,868"/>
+<polyline class="sym" stroke-width="2" points="801,868 817,868"/>
+<text class="net" x="809" y="863" text-anchor="middle">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="809,924 809,932"/>
+<polyline class="sym" stroke-width="1.4" points="800,932 818,932"/>
+<polyline class="sym" stroke-width="1.4" points="803,936 815,936"/>
+<polyline class="sym" stroke-width="1.4" points="806,940 812,940"/>
+<g transform="translate(887,900) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="900" y="898" text-anchor="start">C16</text>
+<text class="val" x="900" y="911" text-anchor="start">4.7u</text>
+<polyline class="wire" stroke-width="1.4" points="887,876 887,868"/>
+<polyline class="sym" stroke-width="2" points="879,868 895,868"/>
+<text class="net" x="887" y="863" text-anchor="middle">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="887,924 887,932"/>
+<polyline class="sym" stroke-width="1.4" points="878,932 896,932"/>
+<polyline class="sym" stroke-width="1.4" points="881,936 893,936"/>
+<polyline class="sym" stroke-width="1.4" points="884,940 890,940"/>
+<g transform="translate(965,900) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="978" y="898" text-anchor="start">C17</text>
+<text class="val" x="978" y="911" text-anchor="start">1u</text>
+<polyline class="wire" stroke-width="1.4" points="965,876 965,868"/>
+<polyline class="sym" stroke-width="2" points="957,868 973,868"/>
+<text class="net" x="965" y="863" text-anchor="middle">+3V3A</text>
+<polyline class="wire" stroke-width="1.4" points="965,924 965,932"/>
+<polyline class="sym" stroke-width="1.4" points="956,932 974,932"/>
+<polyline class="sym" stroke-width="1.4" points="959,936 971,936"/>
+<polyline class="sym" stroke-width="1.4" points="962,940 968,940"/>
+<g transform="translate(1043,900) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="1056" y="898" text-anchor="start">C18</text>
+<text class="val" x="1056" y="911" text-anchor="start">100n</text>
+<polyline class="wire" stroke-width="1.4" points="1043,876 1043,868"/>
+<polyline class="sym" stroke-width="2" points="1035,868 1051,868"/>
+<text class="net" x="1043" y="863" text-anchor="middle">+3V3A</text>
+<polyline class="wire" stroke-width="1.4" points="1043,924 1043,932"/>
+<polyline class="sym" stroke-width="1.4" points="1034,932 1052,932"/>
+<polyline class="sym" stroke-width="1.4" points="1037,936 1049,936"/>
+<polyline class="sym" stroke-width="1.4" points="1040,940 1046,940"/>
+<rect class="body" x="625" y="1000" width="60" height="57.2" rx="2"/>
+<text class="ref" x="655.0" y="982" text-anchor="middle">Y1</text>
+<text class="val" x="655.0" y="995" text-anchor="middle">24 MHz</text>
+<polyline class="wire" stroke-width="1.4" points="603,1017.6 625,1017.6"/>
+<text class="num" x="614.0" y="1014.6" text-anchor="middle">1</text>
+<text class="pin" x="630" y="1021.6" text-anchor="start">X1</text>
+<text class="net" x="599" y="1021.6" text-anchor="end">OSC_IN</text>
+<polyline class="wire" stroke-width="1.4" points="685,1017.6 707,1017.6"/>
+<text class="num" x="696.0" y="1014.6" text-anchor="middle">3</text>
+<text class="pin" x="680" y="1021.6" text-anchor="end">X2</text>
+<text class="net" x="711" y="1021.6" text-anchor="start">OSC_OUT</text>
+<polyline class="wire" stroke-width="1.4" points="685,1039.6 707,1039.6"/>
+<text class="num" x="696.0" y="1036.6" text-anchor="middle">2,4</text>
+<text class="pin" x="680" y="1043.6" text-anchor="end">GND</text>
+<text class="gnd" x="711" y="1043.6" text-anchor="start">GND</text>
+<g transform="translate(590,1110) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="603" y="1108" text-anchor="start">C19</text>
+<text class="val" x="603" y="1121" text-anchor="start">12p</text>
+<polyline class="wire" stroke-width="1.4" points="590,1086 590,1078"/>
+<polyline class="sym" stroke-width="2" points="582,1078 598,1078"/>
+<text class="net" x="590" y="1073" text-anchor="middle">OSC_IN</text>
+<polyline class="wire" stroke-width="1.4" points="590,1134 590,1142"/>
+<polyline class="sym" stroke-width="1.4" points="581,1142 599,1142"/>
+<polyline class="sym" stroke-width="1.4" points="584,1146 596,1146"/>
+<polyline class="sym" stroke-width="1.4" points="587,1150 593,1150"/>
+<g transform="translate(680,1110) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="693" y="1108" text-anchor="start">C20</text>
+<text class="val" x="693" y="1121" text-anchor="start">12p</text>
+<polyline class="wire" stroke-width="1.4" points="680,1086 680,1078"/>
+<polyline class="sym" stroke-width="2" points="672,1078 688,1078"/>
+<text class="net" x="680" y="1073" text-anchor="middle">OSC_OUT</text>
+<polyline class="wire" stroke-width="1.4" points="680,1134 680,1142"/>
+<polyline class="sym" stroke-width="1.4" points="671,1142 689,1142"/>
+<polyline class="sym" stroke-width="1.4" points="674,1146 686,1146"/>
+<polyline class="sym" stroke-width="1.4" points="677,1150 683,1150"/>
+<g transform="translate(800,990) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-10" y2="0"/><line class="wire" stroke-width="1.4" x1="10" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="1.6" d="M-10 0L9-8"/><circle class="none" cx="-10" r="2"/><circle class="none" cx="10" r="2"/></g>
+<text class="ref" x="813" y="988" text-anchor="start">SW1</text>
+<text class="val" x="813" y="1001" text-anchor="start">Boot</text>
+<polyline class="wire" stroke-width="1.4" points="800,966 800,958"/>
+<polyline class="sym" stroke-width="2" points="792,958 808,958"/>
+<text class="net" x="800" y="953" text-anchor="middle">+3V3</text>
+<text class="net" x="800" y="1027" text-anchor="middle">BOOT0</text>
+<g transform="translate(800,1110) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="813" y="1108" text-anchor="start">R11</text>
+<text class="val" x="813" y="1121" text-anchor="start">10k</text>
+<polyline class="wire" stroke-width="1.4" points="800,1086 800,1078"/>
+<polyline class="sym" stroke-width="2" points="792,1078 808,1078"/>
+<text class="net" x="800" y="1073" text-anchor="middle">BOOT0</text>
+<polyline class="wire" stroke-width="1.4" points="800,1134 800,1142"/>
+<polyline class="sym" stroke-width="1.4" points="791,1142 809,1142"/>
+<polyline class="sym" stroke-width="1.4" points="794,1146 806,1146"/>
+<polyline class="sym" stroke-width="1.4" points="797,1150 803,1150"/>
+<g transform="translate(880,1110) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="893" y="1108" text-anchor="start">C21</text>
+<text class="val" x="893" y="1121" text-anchor="start">100n</text>
+<polyline class="wire" stroke-width="1.4" points="880,1086 880,1078"/>
+<polyline class="sym" stroke-width="2" points="872,1078 888,1078"/>
+<text class="net" x="880" y="1073" text-anchor="middle">NRST</text>
+<polyline class="wire" stroke-width="1.4" points="880,1134 880,1142"/>
+<polyline class="sym" stroke-width="1.4" points="871,1142 889,1142"/>
+<polyline class="sym" stroke-width="1.4" points="874,1146 886,1146"/>
+<polyline class="sym" stroke-width="1.4" points="877,1150 883,1150"/>
+<rect class="body" x="990" y="975" width="60" height="145.2" rx="2"/>
+<text class="ref" x="1020.0" y="957" text-anchor="middle">J4</text>
+<text class="val" x="1020.0" y="970" text-anchor="middle">Tag-Connect</text>
+<polyline class="wire" stroke-width="1.4" points="1050,992.6 1072,992.6"/>
+<text class="num" x="1061.0" y="989.6" text-anchor="middle">1</text>
+<text class="pin" x="1045" y="996.6" text-anchor="end">VCC</text>
+<text class="net" x="1076" y="996.6" text-anchor="start">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="1050,1014.6 1072,1014.6"/>
+<text class="num" x="1061.0" y="1011.6" text-anchor="middle">2</text>
+<text class="pin" x="1045" y="1018.6" text-anchor="end">SWDIO</text>
+<text class="net" x="1076" y="1018.6" text-anchor="start">SWDIO</text>
+<polyline class="wire" stroke-width="1.4" points="1050,1036.6 1072,1036.6"/>
+<text class="num" x="1061.0" y="1033.6" text-anchor="middle">3</text>
+<text class="pin" x="1045" y="1040.6" text-anchor="end">RST</text>
+<text class="net" x="1076" y="1040.6" text-anchor="start">NRST</text>
+<polyline class="wire" stroke-width="1.4" points="1050,1058.6 1072,1058.6"/>
+<text class="num" x="1061.0" y="1055.6" text-anchor="middle">4</text>
+<text class="pin" x="1045" y="1062.6" text-anchor="end">SWCLK</text>
+<text class="net" x="1076" y="1062.6" text-anchor="start">SWCLK</text>
+<polyline class="wire" stroke-width="1.4" points="1050,1080.6 1072,1080.6"/>
+<text class="num" x="1061.0" y="1077.6" text-anchor="middle">5</text>
+<text class="pin" x="1045" y="1084.6" text-anchor="end">GND</text>
+<text class="gnd" x="1076" y="1084.6" text-anchor="start">GND</text>
+<polyline class="wire" stroke-width="1.4" points="1050,1102.6 1072,1102.6"/>
+<text class="num" x="1061.0" y="1099.6" text-anchor="middle">6</text>
+<text class="pin" x="1045" y="1106.6" text-anchor="end">SWO</text>
+<text class="net" x="1076" y="1106.6" text-anchor="start">SWO</text>
+<rect class="block" x="1140" y="365" width="540" height="815" rx="6"/>
+<text class="title" x="1154" y="389" text-anchor="start">4. Sensors</text>
+<rect class="body" x="1160" y="432" width="60" height="112.0" rx="2"/>
+<text class="ref" x="1190.0" y="414" text-anchor="middle">J5</text>
+<text class="val" x="1190.0" y="427" text-anchor="middle">Load cell 1</text>
+<polyline class="wire" stroke-width="1.4" points="1220,448.0 1242,448.0"/>
+<text class="num" x="1231.0" y="445.0" text-anchor="middle">1</text>
+<text class="pin" x="1215" y="452.0" text-anchor="end">E+</text>
+<text class="net" x="1246" y="452.0" text-anchor="start">+3V3A</text>
+<polyline class="wire" stroke-width="1.4" points="1220,468.0 1242,468.0"/>
+<text class="num" x="1231.0" y="465.0" text-anchor="middle">2</text>
+<text class="pin" x="1215" y="472.0" text-anchor="end">S+</text>
+<polyline class="wire" stroke-width="1.4" points="1220,488.0 1242,488.0"/>
+<text class="num" x="1231.0" y="485.0" text-anchor="middle">3</text>
+<text class="pin" x="1215" y="492.0" text-anchor="end">S-</text>
+<polyline class="wire" stroke-width="1.4" points="1220,508.0 1242,508.0"/>
+<text class="num" x="1231.0" y="505.0" text-anchor="middle">4</text>
+<text class="pin" x="1215" y="512.0" text-anchor="end">E-</text>
+<polyline class="wire" stroke-width="1.4" points="1220,528.0 1242,528.0"/>
+<text class="num" x="1231.0" y="525.0" text-anchor="middle">MP</text>
+<text class="pin" x="1215" y="532.0" text-anchor="end">shell</text>
+<polyline class="wire" stroke-width="1.4" points="1242,508 1242,528"/>
+<circle class="dot" cx="1242" cy="528" r="3"/>
+<polyline class="wire" stroke-width="1.4" points="1242,528 1242,536"/>
+<polyline class="sym" stroke-width="1.4" points="1233,536 1251,536"/>
+<polyline class="sym" stroke-width="1.4" points="1236,540 1248,540"/>
+<polyline class="sym" stroke-width="1.4" points="1239,544 1245,544"/>
+<polyline class="wire" stroke-width="1.4" points="1242,468 1290,468"/>
+<polyline class="wire" stroke-width="1.4" points="1242,488 1254,488 1254,498 1290,498"/>
+<g transform="translate(1314,468) rotate(0)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="1314" y="458" text-anchor="middle">R12  1k</text>
+<text class="val" x="1314" y="488" text-anchor="middle"></text>
+<text class="net" x="1342" y="472" text-anchor="start">AIN1_P</text>
+<g transform="translate(1314,498) rotate(0)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="1314" y="488" text-anchor="middle">R13  1k</text>
+<text class="val" x="1314" y="518" text-anchor="middle"></text>
+<text class="net" x="1342" y="502" text-anchor="start">AIN1_N</text>
+<rect class="body" x="1160" y="572" width="60" height="112.0" rx="2"/>
+<text class="ref" x="1190.0" y="554" text-anchor="middle">J6</text>
+<text class="val" x="1190.0" y="567" text-anchor="middle">Load cell 2</text>
+<polyline class="wire" stroke-width="1.4" points="1220,588.0 1242,588.0"/>
+<text class="num" x="1231.0" y="585.0" text-anchor="middle">1</text>
+<text class="pin" x="1215" y="592.0" text-anchor="end">E+</text>
+<text class="net" x="1246" y="592.0" text-anchor="start">+3V3A</text>
+<polyline class="wire" stroke-width="1.4" points="1220,608.0 1242,608.0"/>
+<text class="num" x="1231.0" y="605.0" text-anchor="middle">2</text>
+<text class="pin" x="1215" y="612.0" text-anchor="end">S+</text>
+<polyline class="wire" stroke-width="1.4" points="1220,628.0 1242,628.0"/>
+<text class="num" x="1231.0" y="625.0" text-anchor="middle">3</text>
+<text class="pin" x="1215" y="632.0" text-anchor="end">S-</text>
+<polyline class="wire" stroke-width="1.4" points="1220,648.0 1242,648.0"/>
+<text class="num" x="1231.0" y="645.0" text-anchor="middle">4</text>
+<text class="pin" x="1215" y="652.0" text-anchor="end">E-</text>
+<polyline class="wire" stroke-width="1.4" points="1220,668.0 1242,668.0"/>
+<text class="num" x="1231.0" y="665.0" text-anchor="middle">MP</text>
+<text class="pin" x="1215" y="672.0" text-anchor="end">shell</text>
+<polyline class="wire" stroke-width="1.4" points="1242,648 1242,668"/>
+<circle class="dot" cx="1242" cy="668" r="3"/>
+<polyline class="wire" stroke-width="1.4" points="1242,668 1242,676"/>
+<polyline class="sym" stroke-width="1.4" points="1233,676 1251,676"/>
+<polyline class="sym" stroke-width="1.4" points="1236,680 1248,680"/>
+<polyline class="sym" stroke-width="1.4" points="1239,684 1245,684"/>
+<polyline class="wire" stroke-width="1.4" points="1242,608 1290,608"/>
+<polyline class="wire" stroke-width="1.4" points="1242,628 1254,628 1254,638 1290,638"/>
+<g transform="translate(1314,608) rotate(0)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="1314" y="598" text-anchor="middle">R14  1k</text>
+<text class="val" x="1314" y="628" text-anchor="middle"></text>
+<text class="net" x="1342" y="612" text-anchor="start">AIN2_P</text>
+<g transform="translate(1314,638) rotate(0)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="1314" y="628" text-anchor="middle">R15  1k</text>
+<text class="val" x="1314" y="658" text-anchor="middle"></text>
+<text class="net" x="1342" y="642" text-anchor="start">AIN2_N</text>
+<g transform="translate(1450,470) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="1463" y="468" text-anchor="start">C22</text>
+<text class="val" x="1463" y="481" text-anchor="start">100n</text>
+<polyline class="wire" stroke-width="1.4" points="1450,446 1450,438"/>
+<polyline class="sym" stroke-width="2" points="1442,438 1458,438"/>
+<text class="net" x="1450" y="433" text-anchor="middle">AIN1_P</text>
+<text class="net" x="1450" y="507" text-anchor="middle">AIN1_N</text>
+<g transform="translate(1532,470) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="1545" y="468" text-anchor="start">C23</text>
+<text class="val" x="1545" y="481" text-anchor="start">10n</text>
+<polyline class="wire" stroke-width="1.4" points="1532,446 1532,438"/>
+<polyline class="sym" stroke-width="2" points="1524,438 1540,438"/>
+<text class="net" x="1532" y="433" text-anchor="middle">AIN1_P</text>
+<polyline class="wire" stroke-width="1.4" points="1532,494 1532,502"/>
+<polyline class="sym" stroke-width="1.4" points="1523,502 1541,502"/>
+<polyline class="sym" stroke-width="1.4" points="1526,506 1538,506"/>
+<polyline class="sym" stroke-width="1.4" points="1529,510 1535,510"/>
+<g transform="translate(1614,470) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="1627" y="468" text-anchor="start">C24</text>
+<text class="val" x="1627" y="481" text-anchor="start">10n</text>
+<polyline class="wire" stroke-width="1.4" points="1614,446 1614,438"/>
+<polyline class="sym" stroke-width="2" points="1606,438 1622,438"/>
+<text class="net" x="1614" y="433" text-anchor="middle">AIN1_N</text>
+<polyline class="wire" stroke-width="1.4" points="1614,494 1614,502"/>
+<polyline class="sym" stroke-width="1.4" points="1605,502 1623,502"/>
+<polyline class="sym" stroke-width="1.4" points="1608,506 1620,506"/>
+<polyline class="sym" stroke-width="1.4" points="1611,510 1617,510"/>
+<g transform="translate(1450,600) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="1463" y="598" text-anchor="start">C25</text>
+<text class="val" x="1463" y="611" text-anchor="start">100n</text>
+<polyline class="wire" stroke-width="1.4" points="1450,576 1450,568"/>
+<polyline class="sym" stroke-width="2" points="1442,568 1458,568"/>
+<text class="net" x="1450" y="563" text-anchor="middle">AIN2_P</text>
+<text class="net" x="1450" y="637" text-anchor="middle">AIN2_N</text>
+<g transform="translate(1532,600) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="1545" y="598" text-anchor="start">C26</text>
+<text class="val" x="1545" y="611" text-anchor="start">10n</text>
+<polyline class="wire" stroke-width="1.4" points="1532,576 1532,568"/>
+<polyline class="sym" stroke-width="2" points="1524,568 1540,568"/>
+<text class="net" x="1532" y="563" text-anchor="middle">AIN2_P</text>
+<polyline class="wire" stroke-width="1.4" points="1532,624 1532,632"/>
+<polyline class="sym" stroke-width="1.4" points="1523,632 1541,632"/>
+<polyline class="sym" stroke-width="1.4" points="1526,636 1538,636"/>
+<polyline class="sym" stroke-width="1.4" points="1529,640 1535,640"/>
+<g transform="translate(1614,600) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="1627" y="598" text-anchor="start">C27</text>
+<text class="val" x="1627" y="611" text-anchor="start">10n</text>
+<polyline class="wire" stroke-width="1.4" points="1614,576 1614,568"/>
+<polyline class="sym" stroke-width="2" points="1606,568 1622,568"/>
+<text class="net" x="1614" y="563" text-anchor="middle">AIN2_N</text>
+<polyline class="wire" stroke-width="1.4" points="1614,624 1614,632"/>
+<polyline class="sym" stroke-width="1.4" points="1605,632 1623,632"/>
+<polyline class="sym" stroke-width="1.4" points="1608,636 1620,636"/>
+<polyline class="sym" stroke-width="1.4" points="1611,640 1617,640"/>
+<rect class="body" x="1218" y="740" width="100" height="154.79999999999998" rx="2"/>
+<text class="ref" x="1268.0" y="722" text-anchor="middle">U5</text>
+<text class="val" x="1268.0" y="735" text-anchor="middle">ADS1220IPWR</text>
+<polyline class="wire" stroke-width="1.4" points="1196,754.4 1218,754.4"/>
+<text class="num" x="1207.0" y="751.4" text-anchor="middle">11</text>
+<text class="pin" x="1223" y="758.4" text-anchor="start">AIN0</text>
+<text class="net" x="1192" y="758.4" text-anchor="end">AIN1_P</text>
+<polyline class="wire" stroke-width="1.4" points="1196,772.4 1218,772.4"/>
+<text class="num" x="1207.0" y="769.4" text-anchor="middle">10</text>
+<text class="pin" x="1223" y="776.4" text-anchor="start">AIN1</text>
+<text class="net" x="1192" y="776.4" text-anchor="end">AIN1_N</text>
+<polyline class="wire" stroke-width="1.4" points="1196,790.4 1218,790.4"/>
+<text class="num" x="1207.0" y="787.4" text-anchor="middle">7</text>
+<text class="pin" x="1223" y="794.4" text-anchor="start">AIN2</text>
+<text class="net" x="1192" y="794.4" text-anchor="end">AIN2_P</text>
+<polyline class="wire" stroke-width="1.4" points="1196,808.4 1218,808.4"/>
+<text class="num" x="1207.0" y="805.4" text-anchor="middle">6</text>
+<text class="pin" x="1223" y="812.4" text-anchor="start">AIN3</text>
+<text class="net" x="1192" y="812.4" text-anchor="end">AIN2_N</text>
+<polyline class="wire" stroke-width="1.4" points="1196,826.4 1218,826.4"/>
+<text class="num" x="1207.0" y="823.4" text-anchor="middle">9</text>
+<text class="pin" x="1223" y="830.4" text-anchor="start">REFP0</text>
+<text class="net" x="1192" y="830.4" text-anchor="end">+3V3A</text>
+<polyline class="wire" stroke-width="1.4" points="1196,844.4 1218,844.4"/>
+<text class="num" x="1207.0" y="841.4" text-anchor="middle">8</text>
+<text class="pin" x="1223" y="848.4" text-anchor="start">REFN0</text>
+<text class="gnd" x="1192" y="848.4" text-anchor="end">GND</text>
+<polyline class="wire" stroke-width="1.4" points="1196,862.4 1218,862.4"/>
+<text class="num" x="1207.0" y="859.4" text-anchor="middle">12</text>
+<text class="pin" x="1223" y="866.4" text-anchor="start">AVDD</text>
+<text class="net" x="1192" y="866.4" text-anchor="end">+3V3A</text>
+<polyline class="wire" stroke-width="1.4" points="1196,880.4 1218,880.4"/>
+<text class="num" x="1207.0" y="877.4" text-anchor="middle">5</text>
+<text class="pin" x="1223" y="884.4" text-anchor="start">AVSS</text>
+<text class="gnd" x="1192" y="884.4" text-anchor="end">GND</text>
+<polyline class="wire" stroke-width="1.4" points="1318,754.4 1340,754.4"/>
+<text class="num" x="1329.0" y="751.4" text-anchor="middle">2</text>
+<text class="pin" x="1313" y="758.4" text-anchor="end">CS</text>
+<text class="net" x="1344" y="758.4" text-anchor="start">ADC_CS</text>
+<polyline class="wire" stroke-width="1.4" points="1318,772.4 1340,772.4"/>
+<text class="num" x="1329.0" y="769.4" text-anchor="middle">1</text>
+<text class="pin" x="1313" y="776.4" text-anchor="end">SCLK</text>
+<text class="net" x="1344" y="776.4" text-anchor="start">ADC_SCK</text>
+<polyline class="wire" stroke-width="1.4" points="1318,790.4 1340,790.4"/>
+<text class="num" x="1329.0" y="787.4" text-anchor="middle">15</text>
+<text class="pin" x="1313" y="794.4" text-anchor="end">DOUT</text>
+<text class="net" x="1344" y="794.4" text-anchor="start">ADC_MISO</text>
+<polyline class="wire" stroke-width="1.4" points="1318,808.4 1340,808.4"/>
+<text class="num" x="1329.0" y="805.4" text-anchor="middle">16</text>
+<text class="pin" x="1313" y="812.4" text-anchor="end">DIN</text>
+<text class="net" x="1344" y="812.4" text-anchor="start">ADC_MOSI</text>
+<polyline class="wire" stroke-width="1.4" points="1318,826.4 1340,826.4"/>
+<text class="num" x="1329.0" y="823.4" text-anchor="middle">14</text>
+<text class="pin" x="1313" y="830.4" text-anchor="end">DRDY</text>
+<text class="net" x="1344" y="830.4" text-anchor="start">ADC_DRDY</text>
+<polyline class="wire" stroke-width="1.4" points="1318,844.4 1340,844.4"/>
+<text class="num" x="1329.0" y="841.4" text-anchor="middle">3</text>
+<text class="pin" x="1313" y="848.4" text-anchor="end">CLK</text>
+<text class="gnd" x="1344" y="848.4" text-anchor="start">GND</text>
+<polyline class="wire" stroke-width="1.4" points="1318,862.4 1340,862.4"/>
+<text class="num" x="1329.0" y="859.4" text-anchor="middle">13</text>
+<text class="pin" x="1313" y="866.4" text-anchor="end">DVDD</text>
+<text class="net" x="1344" y="866.4" text-anchor="start">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="1318,880.4 1340,880.4"/>
+<text class="num" x="1329.0" y="877.4" text-anchor="middle">4</text>
+<text class="pin" x="1313" y="884.4" text-anchor="end">DGND</text>
+<text class="gnd" x="1344" y="884.4" text-anchor="start">GND</text>
+<g transform="translate(1180,950) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="1193" y="948" text-anchor="start">C28</text>
+<text class="val" x="1193" y="961" text-anchor="start">100n</text>
+<polyline class="wire" stroke-width="1.4" points="1180,926 1180,918"/>
+<polyline class="sym" stroke-width="2" points="1172,918 1188,918"/>
+<text class="net" x="1180" y="913" text-anchor="middle">+3V3A</text>
+<polyline class="wire" stroke-width="1.4" points="1180,974 1180,982"/>
+<polyline class="sym" stroke-width="1.4" points="1171,982 1189,982"/>
+<polyline class="sym" stroke-width="1.4" points="1174,986 1186,986"/>
+<polyline class="sym" stroke-width="1.4" points="1177,990 1183,990"/>
+<g transform="translate(1260,950) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="1273" y="948" text-anchor="start">C29</text>
+<text class="val" x="1273" y="961" text-anchor="start">100n</text>
+<polyline class="wire" stroke-width="1.4" points="1260,926 1260,918"/>
+<polyline class="sym" stroke-width="2" points="1252,918 1268,918"/>
+<text class="net" x="1260" y="913" text-anchor="middle">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="1260,974 1260,982"/>
+<polyline class="sym" stroke-width="1.4" points="1251,982 1269,982"/>
+<polyline class="sym" stroke-width="1.4" points="1254,986 1266,986"/>
+<polyline class="sym" stroke-width="1.4" points="1257,990 1263,990"/>
+<rect class="body" x="1530" y="740" width="80" height="118.8" rx="2"/>
+<text class="ref" x="1570.0" y="722" text-anchor="middle">U6</text>
+<text class="val" x="1570.0" y="735" text-anchor="middle">ISM330DHCX</text>
+<polyline class="wire" stroke-width="1.4" points="1504,754.4 1530,754.4"/>
+<text class="num" x="1517.0" y="751.4" text-anchor="middle">12</text>
+<text class="pin" x="1535" y="758.4" text-anchor="start">CS</text>
+<text class="net" x="1500" y="758.4" text-anchor="end">IMU_CS</text>
+<polyline class="wire" stroke-width="1.4" points="1504,772.4 1530,772.4"/>
+<text class="num" x="1517.0" y="769.4" text-anchor="middle">13</text>
+<text class="pin" x="1535" y="776.4" text-anchor="start">SCL</text>
+<text class="net" x="1500" y="776.4" text-anchor="end">IMU_SCK</text>
+<polyline class="wire" stroke-width="1.4" points="1504,790.4 1530,790.4"/>
+<text class="num" x="1517.0" y="787.4" text-anchor="middle">1</text>
+<text class="pin" x="1535" y="794.4" text-anchor="start">SDO</text>
+<text class="net" x="1500" y="794.4" text-anchor="end">IMU_MISO</text>
+<polyline class="wire" stroke-width="1.4" points="1504,808.4 1530,808.4"/>
+<text class="num" x="1517.0" y="805.4" text-anchor="middle">14</text>
+<text class="pin" x="1535" y="812.4" text-anchor="start">SDA</text>
+<text class="net" x="1500" y="812.4" text-anchor="end">IMU_MOSI</text>
+<polyline class="wire" stroke-width="1.4" points="1504,826.4 1530,826.4"/>
+<text class="num" x="1517.0" y="823.4" text-anchor="middle">4</text>
+<text class="pin" x="1535" y="830.4" text-anchor="start">INT1</text>
+<text class="net" x="1500" y="830.4" text-anchor="end">IMU_INT</text>
+<polyline class="wire" stroke-width="1.4" points="1504,844.4 1530,844.4"/>
+<text class="num" x="1517.0" y="841.4" text-anchor="middle">9</text>
+<text class="pin" x="1535" y="848.4" text-anchor="start">INT2</text>
+<polyline class="nc" stroke-width="1.4" points="1500,840.4 1508,848.4"/>
+<polyline class="nc" stroke-width="1.4" points="1500,848.4 1508,840.4"/>
+<polyline class="wire" stroke-width="1.4" points="1610,754.4 1636,754.4"/>
+<text class="num" x="1623.0" y="751.4" text-anchor="middle">8</text>
+<text class="pin" x="1605" y="758.4" text-anchor="end">VDD</text>
+<text class="net" x="1640" y="758.4" text-anchor="start">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="1610,772.4 1636,772.4"/>
+<text class="num" x="1623.0" y="769.4" text-anchor="middle">5</text>
+<text class="pin" x="1605" y="776.4" text-anchor="end">VDDIO</text>
+<text class="net" x="1640" y="776.4" text-anchor="start">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="1610,790.4 1636,790.4"/>
+<text class="num" x="1623.0" y="787.4" text-anchor="middle">6,7</text>
+<text class="pin" x="1605" y="794.4" text-anchor="end">GND</text>
+<text class="gnd" x="1640" y="794.4" text-anchor="start">GND</text>
+<polyline class="wire" stroke-width="1.4" points="1610,808.4 1636,808.4"/>
+<text class="num" x="1623.0" y="805.4" text-anchor="middle">2</text>
+<text class="pin" x="1605" y="812.4" text-anchor="end">SDx</text>
+<text class="gnd" x="1640" y="812.4" text-anchor="start">GND</text>
+<polyline class="wire" stroke-width="1.4" points="1610,826.4 1636,826.4"/>
+<text class="num" x="1623.0" y="823.4" text-anchor="middle">3</text>
+<text class="pin" x="1605" y="830.4" text-anchor="end">SCx</text>
+<text class="gnd" x="1640" y="830.4" text-anchor="start">GND</text>
+<polyline class="wire" stroke-width="1.4" points="1610,844.4 1636,844.4"/>
+<text class="num" x="1623.0" y="841.4" text-anchor="middle">10,11</text>
+<text class="pin" x="1605" y="848.4" text-anchor="end">AUX</text>
+<polyline class="nc" stroke-width="1.4" points="1632,840.4 1640,848.4"/>
+<polyline class="nc" stroke-width="1.4" points="1632,848.4 1640,840.4"/>
+<g transform="translate(1500,950) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="1513" y="948" text-anchor="start">C30</text>
+<text class="val" x="1513" y="961" text-anchor="start">100n</text>
+<polyline class="wire" stroke-width="1.4" points="1500,926 1500,918"/>
+<polyline class="sym" stroke-width="2" points="1492,918 1508,918"/>
+<text class="net" x="1500" y="913" text-anchor="middle">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="1500,974 1500,982"/>
+<polyline class="sym" stroke-width="1.4" points="1491,982 1509,982"/>
+<polyline class="sym" stroke-width="1.4" points="1494,986 1506,986"/>
+<polyline class="sym" stroke-width="1.4" points="1497,990 1503,990"/>
+<g transform="translate(1590,950) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="1603" y="948" text-anchor="start">C31</text>
+<text class="val" x="1603" y="961" text-anchor="start">100n</text>
+<polyline class="wire" stroke-width="1.4" points="1590,926 1590,918"/>
+<polyline class="sym" stroke-width="2" points="1582,918 1598,918"/>
+<text class="net" x="1590" y="913" text-anchor="middle">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="1590,974 1590,982"/>
+<polyline class="sym" stroke-width="1.4" points="1581,982 1599,982"/>
+<polyline class="sym" stroke-width="1.4" points="1584,986 1596,986"/>
+<polyline class="sym" stroke-width="1.4" points="1587,990 1593,990"/>
+<rect class="body" x="1262" y="1050" width="84" height="100.8" rx="2"/>
+<text class="ref" x="1304.0" y="1032" text-anchor="middle">U7</text>
+<text class="val" x="1304.0" y="1045" text-anchor="middle">VL53L1X</text>
+<polyline class="wire" stroke-width="1.4" points="1214,1064.4 1262,1064.4"/>
+<text class="num" x="1238.0" y="1061.4" text-anchor="middle">9</text>
+<text class="pin" x="1267" y="1068.4" text-anchor="start">SDA</text>
+<text class="net" x="1210" y="1068.4" text-anchor="end">SDA</text>
+<polyline class="wire" stroke-width="1.4" points="1214,1082.4 1262,1082.4"/>
+<text class="num" x="1238.0" y="1079.4" text-anchor="middle">10</text>
+<text class="pin" x="1267" y="1086.4" text-anchor="start">SCL</text>
+<text class="net" x="1210" y="1086.4" text-anchor="end">SCL</text>
+<polyline class="wire" stroke-width="1.4" points="1214,1100.4 1262,1100.4"/>
+<text class="num" x="1238.0" y="1097.4" text-anchor="middle">5</text>
+<text class="pin" x="1267" y="1104.4" text-anchor="start">XSHUT</text>
+<text class="net" x="1210" y="1104.4" text-anchor="end">TOF_XSHUT</text>
+<polyline class="wire" stroke-width="1.4" points="1214,1118.4 1262,1118.4"/>
+<text class="num" x="1238.0" y="1115.4" text-anchor="middle">7</text>
+<text class="pin" x="1267" y="1122.4" text-anchor="start">GPIO1</text>
+<text class="net" x="1210" y="1122.4" text-anchor="end">TOF_INT</text>
+<polyline class="wire" stroke-width="1.4" points="1214,1136.4 1262,1136.4"/>
+<text class="num" x="1238.0" y="1133.4" text-anchor="middle">8</text>
+<text class="pin" x="1267" y="1140.4" text-anchor="start">DNC</text>
+<polyline class="nc" stroke-width="1.4" points="1210,1132.4 1218,1140.4"/>
+<polyline class="nc" stroke-width="1.4" points="1210,1140.4 1218,1132.4"/>
+<polyline class="wire" stroke-width="1.4" points="1346,1064.4 1394,1064.4"/>
+<text class="num" x="1370.0" y="1061.4" text-anchor="middle">1,11</text>
+<text class="pin" x="1341" y="1068.4" text-anchor="end">AVDD</text>
+<text class="net" x="1398" y="1068.4" text-anchor="start">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="1346,1082.4 1394,1082.4"/>
+<text class="num" x="1370.0" y="1079.4" text-anchor="middle">2,3,4,6,12</text>
+<text class="pin" x="1341" y="1086.4" text-anchor="end">GND</text>
+<text class="gnd" x="1398" y="1086.4" text-anchor="start">GND</text>
+<g transform="translate(1340,950) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="1353" y="948" text-anchor="start">C32</text>
+<text class="val" x="1353" y="961" text-anchor="start">100n</text>
+<polyline class="wire" stroke-width="1.4" points="1340,926 1340,918"/>
+<polyline class="sym" stroke-width="2" points="1332,918 1348,918"/>
+<text class="net" x="1340" y="913" text-anchor="middle">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="1340,974 1340,982"/>
+<polyline class="sym" stroke-width="1.4" points="1331,982 1349,982"/>
+<polyline class="sym" stroke-width="1.4" points="1334,986 1346,986"/>
+<polyline class="sym" stroke-width="1.4" points="1337,990 1343,990"/>
+<g transform="translate(1420,950) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-3" y2="0"/><line class="wire" stroke-width="1.4" x1="3" y1="0" x2="24" y2="0"/><path class="sym" stroke-width="2" d="M-3-9V9M3-9V9"/></g>
+<text class="ref" x="1433" y="948" text-anchor="start">C33</text>
+<text class="val" x="1433" y="961" text-anchor="start">4.7u</text>
+<polyline class="wire" stroke-width="1.4" points="1420,926 1420,918"/>
+<polyline class="sym" stroke-width="2" points="1412,918 1428,918"/>
+<text class="net" x="1420" y="913" text-anchor="middle">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="1420,974 1420,982"/>
+<polyline class="sym" stroke-width="1.4" points="1411,982 1429,982"/>
+<polyline class="sym" stroke-width="1.4" points="1414,986 1426,986"/>
+<polyline class="sym" stroke-width="1.4" points="1417,990 1423,990"/>
+<g transform="translate(1450,1045) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="1463" y="1043" text-anchor="start">R16</text>
+<text class="val" x="1463" y="1056" text-anchor="start">2.2k</text>
+<polyline class="wire" stroke-width="1.4" points="1450,1021 1450,1013"/>
+<polyline class="sym" stroke-width="2" points="1442,1013 1458,1013"/>
+<text class="net" x="1450" y="1008" text-anchor="middle">+3V3</text>
+<text class="net" x="1450" y="1082" text-anchor="middle">SDA</text>
+<g transform="translate(1525,1045) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="1538" y="1043" text-anchor="start">R17</text>
+<text class="val" x="1538" y="1056" text-anchor="start">2.2k</text>
+<polyline class="wire" stroke-width="1.4" points="1525,1021 1525,1013"/>
+<polyline class="sym" stroke-width="2" points="1517,1013 1533,1013"/>
+<text class="net" x="1525" y="1008" text-anchor="middle">+3V3</text>
+<text class="net" x="1525" y="1082" text-anchor="middle">SCL</text>
+<g transform="translate(1450,1133) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="1463" y="1131" text-anchor="start">R18</text>
+<text class="val" x="1463" y="1144" text-anchor="start">10k</text>
+<polyline class="wire" stroke-width="1.4" points="1450,1109 1450,1101"/>
+<polyline class="sym" stroke-width="2" points="1442,1101 1458,1101"/>
+<text class="net" x="1450" y="1096" text-anchor="middle">+3V3</text>
+<text class="net" x="1450" y="1170" text-anchor="middle">TOF_XSHUT</text>
+<g transform="translate(1525,1133) rotate(90)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<text class="ref" x="1538" y="1131" text-anchor="start">R19</text>
+<text class="val" x="1538" y="1144" text-anchor="start">10k</text>
+<polyline class="wire" stroke-width="1.4" points="1525,1109 1525,1101"/>
+<polyline class="sym" stroke-width="2" points="1517,1101 1533,1101"/>
+<text class="net" x="1525" y="1096" text-anchor="middle">+3V3</text>
+<text class="net" x="1525" y="1170" text-anchor="middle">TOF_INT</text>
+<rect class="body" x="1578" y="1050" width="44" height="112.0" rx="2"/>
+<text class="ref" x="1600.0" y="1032" text-anchor="middle">J7</text>
+<text class="val" x="1600.0" y="1045" text-anchor="middle">I2C (Qwiic)</text>
+<polyline class="wire" stroke-width="1.4" points="1622,1066.0 1644,1066.0"/>
+<text class="num" x="1633.0" y="1063.0" text-anchor="middle">1</text>
+<text class="pin" x="1617" y="1070.0" text-anchor="end">GND</text>
+<text class="gnd" x="1648" y="1070.0" text-anchor="start">GND</text>
+<polyline class="wire" stroke-width="1.4" points="1622,1086.0 1644,1086.0"/>
+<text class="num" x="1633.0" y="1083.0" text-anchor="middle">2</text>
+<text class="pin" x="1617" y="1090.0" text-anchor="end">3V3</text>
+<text class="net" x="1648" y="1090.0" text-anchor="start">+3V3</text>
+<polyline class="wire" stroke-width="1.4" points="1622,1106.0 1644,1106.0"/>
+<text class="num" x="1633.0" y="1103.0" text-anchor="middle">3</text>
+<text class="pin" x="1617" y="1110.0" text-anchor="end">SDA</text>
+<text class="net" x="1648" y="1110.0" text-anchor="start">SDA</text>
+<polyline class="wire" stroke-width="1.4" points="1622,1126.0 1644,1126.0"/>
+<text class="num" x="1633.0" y="1123.0" text-anchor="middle">4</text>
+<text class="pin" x="1617" y="1130.0" text-anchor="end">SCL</text>
+<text class="net" x="1648" y="1130.0" text-anchor="start">SCL</text>
+<polyline class="wire" stroke-width="1.4" points="1622,1146.0 1644,1146.0"/>
+<text class="num" x="1633.0" y="1143.0" text-anchor="middle">MP</text>
+<text class="pin" x="1617" y="1150.0" text-anchor="end">shell</text>
+<text class="gnd" x="1648" y="1150.0" text-anchor="start">GND</text>
+<g transform="translate(999,1136) rotate(0)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<g transform="translate(1047,1136) rotate(0)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-8" y2="0"/><line class="wire" stroke-width="1.4" x1="8" y1="0" x2="24" y2="0"/><path class="body" d="M-8-8V8L8 0Z"/><path class="sym" stroke-width="2" d="M8-8V8"/><path class="sym" stroke-width="1.2" d="M0-10l6-7M6-10l6-7"/></g>
+<text class="net" x="972" y="1140" text-anchor="end">LED_STAT</text>
+<text class="val" x="999" y="1128" text-anchor="middle">R20 1k</text>
+<text class="val" x="1075" y="1130" text-anchor="start">D5 Green</text>
+<text class="gnd" x="1075" y="1144" text-anchor="start">GND</text>
+<g transform="translate(999,1166) rotate(0)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-13" y2="0"/><line class="wire" stroke-width="1.4" x1="13" y1="0" x2="24" y2="0"/><rect class="body" x="-13" y="-5" width="26" height="10"/></g>
+<g transform="translate(1047,1166) rotate(0)"><line class="wire" stroke-width="1.4" x1="-24" y1="0" x2="-8" y2="0"/><line class="wire" stroke-width="1.4" x1="8" y1="0" x2="24" y2="0"/><path class="body" d="M-8-8V8L8 0Z"/><path class="sym" stroke-width="2" d="M8-8V8"/><path class="sym" stroke-width="1.2" d="M0-10l6-7M6-10l6-7"/></g>
+<text class="net" x="972" y="1170" text-anchor="end">LED_GRIP</text>
+<text class="val" x="999" y="1158" text-anchor="middle">R21 1k</text>
+<text class="val" x="1075" y="1160" text-anchor="start">D6 Amber</text>
+<text class="gnd" x="1075" y="1174" text-anchor="start">GND</text></svg>

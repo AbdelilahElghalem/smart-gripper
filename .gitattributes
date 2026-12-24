@@ -4,3 +4,6 @@ index.html linguist-generated
 src/data/*.json linguist-generated
 *.pdf binary
 *.jpg binary
+*.png binary
+*.webp binary
+*.svg linguist-vendored

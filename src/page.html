@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Smart gripper sensor: assembly and test run</title><meta name="description" content="A sensor board that gives a robot gripper a sense of touch: 3D assembly and a pick-and-test run in the browser.">
+<style>
+:root{--ink:#18232b;--soft:#4c5a64;--rule:#b9c2c8;--bar:#f6f7f8;--acc:#a5121a}
+*{box-sizing:border-box}html,body{height:100%;margin:0}body{display:flex;flex-direction:column;background:#e4e8ea;color:var(--ink);font:16px/1.4 Bahnschrift,"DIN Alternate","Roboto Condensed","Arial Narrow",Arial,sans-serif;overflow:hidden}
+#stage{position:relative;flex:1;min-height:0;overflow:hidden}canvas{display:block;touch-action:none}
+#cap{position:absolute;left:24px;top:20px;max-width:min(420px,calc(100% - 48px));pointer-events:none;background:rgba(246,247,248,.9);padding:14px 18px 15px;border-radius:4px}#cap h2{margin:0;font-size:34px;line-height:1.1;font-weight:600}#cap p{margin:8px 0 0;font-size:18px;color:var(--soft)}
+#lines,#labels{position:absolute;inset:0;pointer-events:none;width:100%;height:100%}#lines path{stroke:var(--ink);stroke-width:1.5;fill:none}#lines path.h{stroke:#fff;stroke-width:4;opacity:.75}#lines circle{fill:var(--ink);stroke:#fff;stroke-width:2}
+.lb{position:absolute;left:0;top:0;background:var(--ink);color:#fff;padding:4px 11px;font-size:16px;line-height:22px;white-space:nowrap;border-radius:3px;opacity:0}
+#bar{display:flex;gap:20px;align-items:center;padding:12px 32px 14px;background:var(--bar);border-top:1px solid var(--rule);flex-wrap:wrap}
+button{font:inherit;color:var(--ink);background:none;border:1px solid var(--rule);border-radius:4px;padding:8px 14px;cursor:pointer;white-space:nowrap}button:hover{border-color:var(--ink)}button:focus-visible{outline:3px solid #1f6fb2;outline-offset:2px}[hidden]{display:none!important}
+#play{background:var(--ink);color:#fff;border-color:var(--ink);min-width:86px}#scr[aria-pressed=true]{background:var(--ink);color:#fff}
+.sec{flex:1 1 220px;min-width:0}.sec button{border:0;padding:2px 0 4px;color:var(--soft);display:block}.sec button[aria-pressed=true]{color:var(--ink);font-weight:600}
+.tr{height:18px;display:flex;align-items:center;cursor:pointer;touch-action:none}.tr i{display:block;width:100%;height:5px;background:#d3d9dd;border-radius:3px;overflow:hidden}.tr b{display:block;height:100%;width:0;background:var(--acc)}
+#load{position:absolute;inset:0;display:grid;place-items:center;font-size:18px;color:var(--soft)}
+@media(max-width:700px){#cap{left:12px;top:12px;max-width:calc(100% - 24px);padding:10px 13px}#cap h2{font-size:25px}#cap p{font-size:15px}#bar{padding:10px 18px 12px;gap:10px 14px}.lb{font-size:12px;padding:1px 7px}.sec{flex:1 1 40%}}
+</style></head><body>
+<main id="stage"><div id="load">Loading the 3D parts…</div><svg id="lines" aria-hidden="true"></svg><div id="labels"></div><div id="cap" aria-live="polite"><h2></h2><p></p></div></main>
+<div id="bar"><button id="play">Pause</button>
+<div class="sec"><button id="b1">1. Assembly</button><div class="tr" id="t1"><i><b id="f1"></b></i></div></div>
+<div class="sec"><button id="b2">2. Test run</button><div class="tr" id="t2"><i><b id="f2"></b></i></div></div>
+<button id="scr" hidden>Operator screen</button><button id="fol" hidden>Back to guided view</button></div>
+<script type="application/json" id="data">@@DATA@@</script><script type="module">@@JS@@</script></body></html>

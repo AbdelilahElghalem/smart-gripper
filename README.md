@@ -18,30 +18,6 @@ The public page is one `index.html`. Everything is inside the file, so it also r
 
 Drag to look around, click the progress bars to jump, and press space to pause.
 
-## The sensor board
-
-![Top view with numbered parts](images/sensor-board-numbered.png)
-
-| | | | |
-|---|---|---|---|
-| **1** | 24 V and CAN plug | **10** | USB-C |
-| **2** | Input protection: fuse, surge clamp, two diodes | **11** | Motor link |
-| **3** | Voltage converter, 24 V to 3.3 V | **12** | Load cell 1 plug |
-| **4** | Coil of the converter | **13** | Load cell 2 plug |
-| **5** | Controller | **14** | I2C plug for extra sensors |
-| **6** | Force converter for the load cells | **15** | Status and grip lights |
-| **7** | Motion sensor | **16** | BOOT button |
-| **8** | Distance sensor | **17** | Debug pads |
-| **9** | CAN driver | **18** | 120 ohm jumper for the CAN cable |
-
-![Top view with the printed part names](images/sensor-board-top.png)
-
-### Schematic
-
-[![Schematic of the sensor board](images/schematic-draft.svg)](images/schematic-draft.svg)
-
-Click the drawing to open it full size.
-
 ## The design
 
 | Sensor board | |
@@ -90,7 +66,7 @@ The board layout passes its design rule check with no errors and no missing conn
 | `src/js/20-app.js` | 3D view, both sections, operator screen and controls |
 | `src/data/geometry.json` | packed 3D parts of the board and the gripper |
 | `cad/` | gripper and sensor board as STEP files, for SolidWorks, Fusion and other CAD programs, and the gripper's design source |
-| `images/` | pictures on this page and the schematic |
+| `images/` | pictures of the board and the schematic |
 | `specs/` | parts list and connection list |
 | `tests/` | the checks above and the results of the function test |
 | `tools/build.mjs` | makes `index.html` |

@@ -66,7 +66,7 @@ The board layout passes its design rule check with no errors and no missing conn
 | `src/js/20-app.js` | 3D view, both sections, operator screen and controls |
 | `src/data/geometry.json` | packed 3D parts of the board and the gripper |
 | `cad/` | gripper and sensor board as STEP files, for SolidWorks, Fusion and other CAD programs, and the gripper's design source |
-| `images/` | pictures of the board and the schematic |
+| `images/` | pictures of the board and the gripper, and the schematic |
 | `specs/` | parts list and connection list |
 | `tests/` | the checks above and the results of the function test |
 | `tools/build.mjs` | makes `index.html` |

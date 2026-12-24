@@ -1,0 +1,6 @@
+* text=auto eol=lf
+index.html linguist-generated
+*.step linguist-vendored
+src/data/*.json linguist-generated
+*.pdf binary
+*.jpg binary

@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+__pycache__/
+*.kicad_prl
+*-backups/
+.history/
+docs/fig/
+docs/schematic-draft.*

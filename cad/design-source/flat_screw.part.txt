@@ -1,0 +1,15 @@
+partdown 3
+part "Countersunk screw" {
+  material "304 stainless"
+  color "#9da3a9"
+  bought
+  param d = 3 mm in 3..4 mm "Thread"
+  param length = 8 mm in 5..16 mm "Length"
+  designation "ISO 10642 M{d:mm} x {length:mm}"
+  // Flat head that finishes flush with the surface
+  sketch half on xz { half = polygon([[0, -length], [d / 2, -length], [d / 2, -d / 2], [d, 0], [0, 0]]) }
+  body = revolve(half, axis: y)
+  sketch key_plan on body.top { key = ngon(6, across: 2 mm) }
+  key = cut(key_plan, depth: 1.2 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

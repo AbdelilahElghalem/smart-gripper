@@ -1,0 +1,27 @@
+partdown 3
+part "Gearmotor" {
+  material "1018 steel"
+  color "#b4b8bc"
+  bought
+  designation "Pololu 25D gearmotor, 24 V, 99:1, with encoder"
+  // rough: mass and the length with the encoder are typical values, check the maker's drawing
+  mass 105 g
+
+  param motor_d = 25 mm in 20..30 mm "Diameter"
+  // Gearbox, with its mounting face at z = 0 and the shaft pointing down
+  sketch gearbox_plan on xy { outline = circle(d: motor_d) }
+  gearbox = extrude(gearbox_plan, 27 mm)
+  sketch can_plan on gearbox.top { outline = circle(d: motor_d - 0.8 mm) }
+  can = extrude(can_plan, 30 mm)
+  // Encoder cap
+  sketch cap_plan on can.top { outline = circle(d: motor_d - 1.5 mm) }
+  cap = extrude(cap_plan, 14 mm)
+  sketch boss_plan on gearbox.bottom { outline = circle(d: 7 mm) }
+  boss = extrude(boss_plan, 2.5 mm)
+  // D shaft
+  sketch shaft_plan on gearbox.bottom { outline = circle(d: 4 mm) - rect(4 mm, 1 mm, center: [0, -2 mm]) }
+  shaft = extrude(shaft_plan, 12.5 mm)
+  taps = hole(gearbox.bottom, at: [[-8.5 mm, 0], [8.5 mm, 0]], thread: "M3", depth: 5 mm)
+  color cap "#2a2c30"
+  frame face = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,32 @@
+partdown 3
+part "Front cover" {
+  material "PETG"
+  color "#e6e7e8"
+  made by print(walls: 3, infill: 25)
+  or made by print(process: "SLS"), material "PA12"
+
+  param wall = 2.4 mm in 2..3 mm "Wall"
+  // Curved shell that follows the front of the wrist plate
+  sketch plan on xy(128.3 mm) {
+    outer = path([32.8 mm, -20.2 mm], arc([-32.8 mm, -20.2 mm], through: [0, -33 mm]))
+    inner = path([32.8 mm - wall, -20.2 mm], arc([wall - 32.8 mm, -20.2 mm], through: [0, wall - 33 mm]))
+    skirt_right = rect(wall, 12.4 mm, center: [32.8 mm - wall / 2, -14.1 mm])
+    skirt_left = rect(wall, 12.4 mm, center: [wall / 2 - 32.8 mm, -14.1 mm])
+    corner_right = rect(wall + 1.5 mm, 2 mm, center: [32.8 mm - wall / 2 - 0.75 mm, -20 mm])
+    corner_left = rect(wall + 1.5 mm, 2 mm, center: [wall / 2 - 32 mm - 0.05 mm, -20 mm])
+    outline = (outer - inner) + skirt_right + skirt_left + corner_right + corner_left
+  }
+  shell_body = extrude(plan, 67.4 mm)
+  // Full-height ribs that hold the brass inserts and print without supports
+  sketch boss_plan on yz(24 mm) { bosses = rect(8 mm, 64.4 mm, center: [-13 mm, 160.5 mm]) }
+  right_bosses = extrude(boss_plan, 8.8 mm)
+  left_bosses = mirror(right_bosses, across: yz)
+  right_inserts = hole(shell_body.right, at: [[-13 mm, 142 mm], [-13 mm, 186 mm]], d: 4 mm, depth: 7 mm)
+  left_inserts = hole(shell_body.left, at: [[13 mm, 142 mm], [13 mm, 186 mm]], d: 4 mm, depth: 7 mm)
+  // Red line across the front
+  sketch stripe_plan on xz(-15.4 mm) { stripe = rect(68 mm, 3 mm, center: [0, 186 mm]) }
+  stripe = cut(stripe_plan, depth: 0.8 mm, wrap: shell_body.near([0, -33 mm, 150 mm]))
+  color stripe.floor "#b3161f"
+  frame print_bed = place(shell_body.bottom, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

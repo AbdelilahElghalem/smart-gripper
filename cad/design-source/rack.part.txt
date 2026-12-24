@@ -1,0 +1,23 @@
+partdown 3
+part "Rack" {
+  material "1018 steel"
+  color "#8d9399"
+  made by "wire EDM" then thread
+  or made by "gear cutting" then machine
+
+  param rack_t = 8 mm in 6..10 mm "Face width"
+  let pitch = pi * 1 mm
+
+  // Module 1 teeth along the front edge, meshing with the pinion at y = 31
+  sketch bar_plan on xy(107 mm) {
+    bar = rect(69 mm, 6.65 mm, center: [17.5 mm, 43.675 mm])
+    tooth = polygon([[-1.19 mm, 40.4 mm], [-0.37 mm, 38.1 mm], [0.37 mm, 38.1 mm], [1.19 mm, 40.4 mm]])
+    teeth = repeat(tooth, at: row(from: [-4.5 * pitch, 0], to: [15.5 * pitch, 0], count: 21))
+    outline = bar + teeth
+  }
+  bar = extrude(bar_plan, rack_t)
+  taps = hole(bar.bottom, at: [[27 mm, 44 mm, 107 mm], [47 mm, 44 mm, 107 mm]], thread: "M3", depth: 6.5 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  // The second rack is the same part turned half round the pinion
+  frame turned = place(origin: [0, 62 mm, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

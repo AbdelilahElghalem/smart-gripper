@@ -1,0 +1,24 @@
+partdown 3
+part "Side plate" {
+  material "6061-T6"
+  color "#c9cdd1"
+  made by machine
+  or made by laser then thread, material "5083"
+
+  param side_t = 8 mm in 6..10 mm "Thickness"
+  // Tall plate that ties the body to the wrist plate
+  sketch face_plan on yz(33 mm) { outline = polygon([[-20 mm, 128 mm], [50 mm, 128 mm], [50 mm, 206 mm], [-20 mm, 206 mm]], corner: [3 mm, 3 mm, 10 mm, 10 mm]) }
+  plate = extrude(face_plan, side_t)
+  // Windows save weight and leave a diagonal brace
+  sketch window_plan on yz(33 mm) {
+    low = polygon([[-1 mm, 140 mm], [36 mm, 140 mm], [-1 mm, 177 mm]], corner: 4 mm)
+    high = polygon([[40 mm, 148 mm], [40 mm, 186 mm], [2 mm, 186 mm]], corner: 4 mm)
+  }
+  windows = cut(window_plan)
+  wrist_screws = hole(plate.right, at: [[-12 mm, 201 mm], [15 mm, 201 mm], [42 mm, 201 mm]], d: 4.5 mm, counterbore_d: 8 mm, counterbore_depth: 4.4 mm)
+  cover_screws = hole(plate.right, at: [[-13 mm, 142 mm], [-13 mm, 186 mm], [45 mm, 140 mm], [45 mm, 188 mm]], d: 3.4 mm, countersink_d: 6.4 mm)
+  body_taps = hole(plate.bottom, at: [[37 mm, -13 mm, 128 mm], [37 mm, 43 mm, 128 mm]], thread: "M4", depth: 9 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame cover_seats = axis(cover_screws, at: plate.right)
+  frame wrist_seats = axis(wrist_screws, at: wrist_screws[0].counterbore_floor)
+}

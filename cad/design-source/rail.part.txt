@@ -1,0 +1,16 @@
+partdown 3
+part "Slide rail" {
+  material "1018 steel"
+  color "#a9aeb3"
+  bought
+  designation "MGN12 linear rail, 145 mm"
+  param rail_l = 145 mm in 120..200 mm "Length"
+  // Rail section, seen along its length, with the usual side grooves
+  sketch section on yz(-rail_l / 2) {
+    outline = polygon([[-6 mm, 116 mm], [-6 mm, 113.5 mm], [-5 mm, 112.5 mm], [-5 mm, 111 mm], [-6 mm, 110 mm], [-6 mm, 108 mm], [6 mm, 108 mm], [6 mm, 110 mm], [5 mm, 111 mm], [5 mm, 112.5 mm], [6 mm, 113.5 mm], [6 mm, 116 mm]])
+  }
+  rail = extrude(section, rail_l)
+  screw_holes = hole(rail.bottom, at: row(from: [-62.5 mm, 0], to: [62.5 mm, 0], count: 6), d: 3.5 mm, counterbore_d: 6 mm, counterbore_depth: 4.5 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame screw_seats = axis(screw_holes, at: screw_holes[0].counterbore_floor)
+}

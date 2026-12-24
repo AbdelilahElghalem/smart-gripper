@@ -1,0 +1,20 @@
+partdown 3
+part "Finger foot" {
+  material "6061-T6"
+  color "#d5d8db"
+  made by machine
+  or made by laser then drill, material "5052-H32"
+
+  param foot_t = 6 mm in 5..8 mm "Thickness"
+
+  // One flat plate: wide at the pads, narrow at the load cell
+  sketch face_plan on yz(31.5 mm) {
+    outline = polygon([[-19 mm, 0], [17 mm, 0], [17 mm, 13 mm], [9 mm, 22 mm], [9 mm, 39 mm], [-9 mm, 39 mm], [-9 mm, 22 mm], [-19 mm, 13 mm]], corner: 2 mm)
+  }
+  plate = extrude(face_plan, foot_t)
+  // Screws into the free end of the load cell, heads sunk on the inside
+  cell_screws = hole(plate.left, at: [[0, 19 mm], [0, 34 mm]], d: 4.3 mm, counterbore_d: 8 mm, counterbore_depth: 3 mm)
+  pad_taps = hole(plate.left, at: [[8.5 mm, 6 mm], [-0.5 mm, 6 mm]], thread: "M3")
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame screw_seats = axis(cell_screws, at: cell_screws[0].counterbore_floor)
+}

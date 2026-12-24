@@ -1,0 +1,14 @@
+partdown 3
+part "Overload stop" {
+  material "304 stainless"
+  color "#6f757b"
+  bought
+  designation "ISO 4026 M4 x {length:mm}"
+  param length = 8 mm in 8..16 mm "Length"
+  // Set screw whose tip waits just behind the load cell
+  sketch plan on xy { outline = circle(d: 4 mm) }
+  rod = extrude(plan, length, down: true)
+  sketch key_plan on rod.top { key = ngon(6, across: 2 mm) }
+  key = cut(key_plan, depth: 2.5 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

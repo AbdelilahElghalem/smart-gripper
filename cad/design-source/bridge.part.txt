@@ -1,0 +1,34 @@
+partdown 3
+part "Palm bridge" {
+  material "5052-H32" (density: 2680 kg/m3, modulus: 70 GPa, yield: 193 MPa)
+  color "#b3161f"
+  made by laser then bend then thread then coat
+  or made by machine, material "6061-T6"
+
+  param sheet = 4 mm in 3..5 mm "Sheet thickness"
+  param half_w = 27 mm in 25..30 mm "Half width of the tray"
+
+  // One bent strip: front leg, tray and back leg
+  sketch side_view on yz {
+    outer = polygon([[-24 mm, 128 mm], [-24 mm, 60.6 mm], [54 mm, 60.6 mm], [54 mm, 128 mm]], corner: [0, 8 mm, 8 mm, 0])
+    inner = polygon([[-20 mm, 130 mm], [-20 mm, 64.6 mm], [50 mm, 64.6 mm], [50 mm, 130 mm]], corner: [0, 4 mm, 4 mm, 0])
+    outline = outer - inner
+  }
+  strip = extrude(side_view, 2 * half_w, both: true)
+  // Slimmer legs, seen from the front
+  sketch leg_view on xz {
+    slim = polygon([[-27.5 mm, 74 mm], [-21 mm, 84 mm], [-21 mm, 129 mm], [-27.5 mm, 129 mm]]) + polygon([[27.5 mm, 74 mm], [27.5 mm, 129 mm], [21 mm, 129 mm], [21 mm, 84 mm]])
+    window = rect(22 mm, 30 mm, center: [0, 94 mm], corner: 5 mm)
+  }
+  leg_shape = cut(leg_view)
+  // Opening behind the board for air and for reaching the solder side
+  sketch tray_plan on xy(64.6 mm) { opening = rect(34 mm, 26 mm, center: [0, 16.4 mm], corner: 5 mm) }
+  tray_window = cut(tray_plan)
+  board_taps = hole(strip.bottom, at: [[-23.5 mm, -0.6 mm, 60.6 mm], [23.5 mm, -0.6 mm, 60.6 mm], [23.5 mm, 33.4 mm, 60.6 mm], [-23.5 mm, 33.4 mm, 60.6 mm]], thread: "M3")
+  leg_screws = hole(strip.front, at: [[-14 mm, 122 mm], [14 mm, 122 mm]], d: 4.5 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame front_seats = axis(leg_screws, at: strip.front)
+  frame spacer_seats = axis(board_taps, at: strip.bottom)
+  frame back_seat_a = place(origin: [-14 mm, 54 mm, 122 mm], z: [0, 1, 0])
+  frame back_seat_b = place(origin: [14 mm, 54 mm, 122 mm], z: [0, 1, 0])
+}

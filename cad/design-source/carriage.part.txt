@@ -1,0 +1,40 @@
+partdown 3
+part "Finger carriage" {
+  material "6061-T6"
+  color "#d5d8db"
+  made by machine
+
+  param leg_t = 10 mm in 8..14 mm "Leg thickness"
+  param reach: count = 1 in 0..1 "Rack side: 0 near, 1 far"
+  let rack_y = [18 mm, 44 mm][reach]
+  let back_y = [22 mm, 48 mm][reach]
+  let leg_x = 50.2 mm
+
+  // Flat plate that bolts under the slide block and carries the rack
+  sketch plate_plan on xy(95 mm) {
+    outline = polygon([[19.5 mm, -14 mm], [leg_x + leg_t, -14 mm], [leg_x + leg_t, 14 mm], [54 mm, 20 mm], [54 mm, back_y], [19.5 mm, back_y]], corner: 0.9 mm)
+  }
+  plate = extrude(plate_plan, 8 mm)
+  // Raised land under the rack
+  sketch land_plan on xy(95 mm) { land = rect(34.5 mm, 7 mm, center: [36.75 mm, back_y - 3.9 mm]) }
+  land = extrude(land_plan, 12 mm)
+  // Outer leg: holds the load cell at the top and guards it from knocks
+  sketch leg_plan on yz(leg_x) {
+    leg = polygon([[-12 mm, 100 mm], [-12 mm, 60 mm], [-7 mm, 45 mm], [-7 mm, 22 mm], [7 mm, 22 mm], [7 mm, 45 mm], [12 mm, 60 mm], [12 mm, 100 mm]], corner: 3 mm)
+  }
+  leg = extrude(leg_plan, leg_t)
+  // Clearance so that only the top 25 mm touches the load cell and the rest is free to bend
+  sketch relief_plan on xz { relief = rect(4 mm, 60 mm, center: [leg_x - 0.5 mm, 39 mm]) }
+  relief = cut(relief_plan)
+  cell_screws = hole(leg.right, at: [[0, 74 mm], [0, 89 mm]], d: 5.3 mm, counterbore_d: 10 mm, counterbore_depth: 5 mm)
+  // why: an adjustable stop catches the load cell before it is overloaded
+  stop_tap = hole(leg.right, at: [0, 26.5 mm], thread: "M4")
+  block_screws = hole(plate.bottom, at: [[24 mm, 10 mm, 95 mm], [44 mm, 10 mm, 95 mm], [44 mm, -10 mm, 95 mm], [24 mm, -10 mm, 95 mm]], d: 3.4 mm, counterbore_d: 6 mm, counterbore_depth: 3.2 mm)
+  rack_screws = hole(plate.bottom, at: [[27 mm, rack_y, 95 mm], [47 mm, rack_y, 95 mm]], d: 3.4 mm, counterbore_d: 6 mm, counterbore_depth: 5 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame slide = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame cell_seats = axis(cell_screws, at: cell_screws[0].counterbore_floor)
+  frame block_seats = axis(block_screws, at: block_screws[0].counterbore_floor)
+  frame rack_seats = axis(rack_screws, at: rack_screws[0].counterbore_floor)
+  frame stop_seat = place(origin: [58.7 mm, 0, 26.5 mm], z: [1, 0, 0])
+}

@@ -1,0 +1,27 @@
+partdown 3
+part "Wrist plate" {
+  material "6061-T6"
+  color "#d5d8db"
+  made by machine
+
+  param bolt_circle = 50 mm in 40..63 mm "Robot bolt circle"
+  param wrist_t = 10 mm in 8..14 mm "Thickness"
+  // Plate that bolts to the robot flange, ISO 9409-1-50-4-M6
+  sketch plan on xy(196 mm) {
+    outline = path([33 mm, -20 mm], line([33 mm, 50 mm]), line([-33 mm, 50 mm]), line([-33 mm, -20 mm]), arc([33 mm, -20 mm], through: [0, -33 mm]))
+  }
+  plate = extrude(plan, wrist_t)
+  // Round boss that centres the gripper in the robot flange
+  sketch boss_plan on plate.top { boss = circle(d: 31.4 mm) }
+  boss = extrude(boss_plan, 5 mm)
+  sketch bore_plan on boss.top { bore = circle(d: 20 mm) }
+  bore = cut(bore_plan)
+  robot_screws = hole(plate.bottom, at: ring(center: [0, 0], d: bolt_circle, count: 4, start: 45 deg), d: 6.6 mm)
+  // rough: turn the plate to suit the robot's own pin hole
+  pin_hole = hole(plate.top, at: [0, -25 mm], d: 6 mm, depth: 7 mm)
+  right_taps = hole(plate.right, at: [[-12 mm, 201 mm], [15 mm, 201 mm], [42 mm, 201 mm]], thread: "M4", depth: 10 mm)
+  left_taps = hole(plate.left, at: [[12 mm, 201 mm], [-15 mm, 201 mm], [-42 mm, 201 mm]], thread: "M4", depth: 10 mm)
+  boss_rim = chamfer(edges(boss.top, boss.sides), 1 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame robot_seats = axis(robot_screws, at: plate.bottom)
+}

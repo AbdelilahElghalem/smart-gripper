@@ -1,0 +1,13 @@
+partdown 3
+part "Pinion" {
+  material "1018 steel"
+  color "#8d9399"
+  bought
+  designation "Spur gear, module 1, 16 teeth, 8 mm face, 4 mm bore with set screw"
+
+  param teeth: count = 16 in 14..20 "Teeth"
+  // Drives both racks, one on each side
+  sketch gear_plan on xy { outline = gear(teeth, module: 1 mm, backlash: 0.15 mm, shift: 0.1) - circle(d: 4.05 mm) }
+  gear = extrude(gear_plan, 8 mm)
+  frame hub = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

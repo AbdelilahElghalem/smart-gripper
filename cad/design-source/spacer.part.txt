@@ -1,0 +1,12 @@
+partdown 3
+part "Board spacer" {
+  material "6061-T6"
+  color "#c9cdd1"
+  bought
+  designation "Spacer, 6 mm outside, 3.2 mm bore, 3 mm long"
+  param spacer_l = 3 mm in 2..6 mm "Length"
+  // Holds the board off the tray so its solder side stays clear
+  sketch plan on xy { outline = circle(d: 6 mm) - circle(d: 3.2 mm) }
+  tube_body = extrude(plan, spacer_l)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

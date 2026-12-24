@@ -1,0 +1,21 @@
+partdown 3
+part "Load cell" {
+  material "6061-T6"
+  color "#c4c8cc"
+  bought
+  designation "HT Sensor TAL220, 5 kg, 1 mV/V"
+
+  param cell_l = 80 mm in 60..100 mm "Length"
+  param cell_w = 12.7 mm in 10..16 mm "Width and height"
+
+  // The bar stands upright, with its free end at the bottom
+  sketch bar_plan on xy(14 mm) { outline = rect(cell_w, cell_w, center: [43.85 mm, 0]) }
+  bar = extrude(bar_plan, cell_l)
+  // The window that lets the bar bend, seen from the front
+  sketch window_plan on xz { window = circle(d: 9 mm, center: [43.85 mm, 50.5 mm]) + circle(d: 9 mm, center: [43.85 mm, 57.5 mm]) }
+  window = cut(window_plan)
+  // Two M4 holes at the free end and two M5 at the fixed end
+  finger_holes = hole(bar.left, at: [[0, 19 mm], [0, 34 mm]], thread: "M4")
+  mount_holes = hole(bar.right, at: [[0, 74 mm], [0, 89 mm]], thread: "M5")
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

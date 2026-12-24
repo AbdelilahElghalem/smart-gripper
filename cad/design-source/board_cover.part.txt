@@ -1,0 +1,43 @@
+partdown 3
+part "Clear board cover" {
+  // why: covers the main board but keeps it visible
+  material "Clear polycarbonate" (density: 1200 kg/m3, modulus: 2.3 GPa, yield: 62 MPa)
+  color "#dcebf2"
+  made by machine
+  or made by print(process: "SLA"), material "Clear resin" (density: 1180 kg/m3)
+
+  param wall = 2 mm in 1.5..3 mm "Wall thickness"
+  param floor_z = 43.5 mm in 40..44 mm "Height of the outer face"
+  let rim_z = 57.5 mm
+
+  // A shallow tray that closes over the parts side of the board
+  sketch floor_plan on xy(floor_z) { outline = rect(60 mm, 49 mm, center: [0, 15.9 mm], corner: 4 mm) }
+  tray = extrude(floor_plan, rim_z - floor_z)
+  sketch pocket_plan on tray.top { pocket = rect(60 mm - 2 * wall, 49 mm - 2 * wall, center: [0, 15.9 mm], corner: 2 mm) }
+  pocket = cut(pocket_plan, depth: rim_z - floor_z - wall)
+  // Solid corners that press the board against its spacers, stepped back near the plugs
+  sketch foot_plan on xy(floor_z + wall - 0.5 mm) {
+    feet = rect(9.6 mm, 9.7 mm, center: [23.7 mm, 33.85 mm], corner: 2 mm) + rect(9.6 mm, 9.7 mm, center: [-23.7 mm, 33.85 mm], corner: 2 mm) + rect(9.6 mm, 11 mm, center: [23.7 mm, -1.5 mm], corner: 2 mm) + rect(9.6 mm, 11 mm, center: [-23.7 mm, -1.5 mm], corner: 2 mm)
+  }
+  feet = extrude(foot_plan, 5 mm)
+  sketch post_plan on xy(floor_z + wall - 0.5 mm) {
+    posts = rect(8.2 mm, 8.4 mm, center: [24.4 mm, 34.4 mm], corner: 2 mm) + rect(8.2 mm, 8.4 mm, center: [-24.4 mm, 34.4 mm], corner: 2 mm) + rect(8.2 mm, 9.6 mm, center: [24.4 mm, -2.2 mm], corner: 2 mm) + rect(8.2 mm, 9.6 mm, center: [-24.4 mm, -2.2 mm], corner: 2 mm)
+  }
+  posts = extrude(post_plan, 56 mm - floor_z - wall + 0.5 mm)
+  board_screws = hole(tray.bottom, at: [[-23.5 mm, -0.6 mm, 43.5 mm], [23.5 mm, -0.6 mm, 43.5 mm], [23.5 mm, 33.4 mm, 43.5 mm], [-23.5 mm, 33.4 mm, 43.5 mm]], d: 3.4 mm, counterbore_d: 6.5 mm, counterbore_depth: 48.5 mm - floor_z)
+  // why: the distance sensor looks out through an open window, since plastic in front of it reflects its own light back
+  sketch window_plan on tray.bottom { window = rect(13 mm, 8.4 mm, center: [0, 2.2 mm], corner: 1 mm) }
+  window = cut(window_plan, depth: wall)
+  // Notches from the rim let every plug go in and out
+  sketch front_plan on xz(8.7 mm) { cells = rect(13 mm, 8 mm, center: [13.3 mm, 54.5 mm]) + rect(13 mm, 8 mm, center: [-13.3 mm, 54.5 mm]) }
+  front_notches = cut(front_plan, depth: 2.2 mm)
+  sketch back_plan on xz(-38.2 mm) { plugs = rect(12.4 mm, 13 mm, center: [13 mm, 52 mm]) + rect(13 mm, 8 mm, center: [-15 mm, 54.5 mm]) }
+  back_notches = cut(back_plan, depth: 2.2 mm)
+  sketch side_plan on yz(30.1 mm) { addon = rect(9 mm, 7 mm, center: [8.9 mm, 55 mm]) }
+  addon_notch = cut(side_plan, depth: 2.2 mm)
+  sketch usb_plan on yz(-27.9 mm) { usb = rect(13.5 mm, 9 mm, center: [13.5 mm, 54 mm]) }
+  usb_notch = cut(usb_plan, depth: 2.2 mm)
+
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame screw_seats = axis(board_screws, at: board_screws[0].counterbore_floor)
+}

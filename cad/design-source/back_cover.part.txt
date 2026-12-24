@@ -1,0 +1,30 @@
+partdown 3
+part "Back cover" {
+  material "PETG"
+  color "#e6e7e8"
+  made by print(walls: 3, infill: 25)
+  or made by print(process: "SLS"), material "PA12"
+
+  param wall = 2.4 mm in 2..3 mm "Wall"
+  // Flat back with short sides that slip between the side plates
+  sketch plan on xy(128.3 mm) {
+    back = rect(65.6 mm, wall, center: [0, 50 mm - wall / 2])
+    sides = rect(wall, 9.5 mm, center: [32.8 mm - wall / 2, 45.25 mm]) + rect(wall, 9.5 mm, center: [wall / 2 - 32.8 mm, 45.25 mm])
+    outline = back + sides
+  }
+  shell_body = extrude(plan, 67.4 mm)
+  // Full-height ribs that hold the brass inserts and print without supports
+  sketch boss_plan on yz(24 mm) { bosses = rect(8 mm, 64.4 mm, center: [45 mm, 160.5 mm]) }
+  right_bosses = extrude(boss_plan, 8.8 mm)
+  left_bosses = mirror(right_bosses, across: yz)
+  right_inserts = hole(shell_body.right, at: [[45 mm, 140 mm], [45 mm, 188 mm]], d: 4 mm, depth: 7 mm)
+  left_inserts = hole(shell_body.left, at: [[-45 mm, 140 mm], [-45 mm, 188 mm]], d: 4 mm, depth: 7 mm)
+  // Vents for the motor
+  sketch vent_plan on shell_body.back { vents = repeat(slot(from: [-14 mm, 0], to: [14 mm, 0], width: 3 mm), at: row(from: [0, 156 mm], to: [0, 180 mm], count: 5)) }
+  vents = cut(vent_plan, depth: 3 mm)
+  // Cable exit
+  sketch cable_plan on shell_body.back { exit = rect(16 mm, 12 mm, center: [0, 133 mm], corner: 2 mm) }
+  cable_exit = cut(cable_plan, depth: 3 mm)
+  frame print_bed = place(shell_body.bottom, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

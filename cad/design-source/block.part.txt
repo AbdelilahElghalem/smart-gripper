@@ -1,0 +1,19 @@
+partdown 3
+part "Slide block" {
+  material "1018 steel"
+  color "#b9bdc1"
+  bought
+  designation "MGN12H slide block"
+  param block_l = 45.4 mm in 34..50 mm "Length"
+  // Steel block that rides on the rail, open at the top
+  sketch section on yz(34 mm - block_l / 2) {
+    body = rect(27 mm, 10 mm, center: [0, 108 mm], corner: 0.8 mm)
+    slot = rect(12.6 mm, 8.2 mm, center: [0, 111.8 mm])
+    outline = body - slot
+  }
+  block = extrude(section, block_l)
+  taps = hole(block.bottom, at: [[24 mm, 10 mm, 103 mm], [44 mm, 10 mm, 103 mm], [44 mm, -10 mm, 103 mm], [24 mm, -10 mm, 103 mm]], thread: "M3", depth: 3.5 mm)
+  color block.left "#c23a2e"
+  color block.right "#c23a2e"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

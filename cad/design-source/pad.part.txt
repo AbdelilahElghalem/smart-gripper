@@ -1,0 +1,28 @@
+partdown 3
+part "Grip pad" {
+  material "ESD TPU 95A" (density: 1220 kg/m3)
+  color "#2b2d30"
+  made by print(walls: 4, infill: 100)
+  or made by mold, material "ESD polyurethane 90A" (density: 1200 kg/m3)
+
+  param pad_h = 12 mm in 9..15 mm "Pad height"
+
+  // Thin back plate that joins the two teeth
+  sketch back_plan on xy { back = rect(3 mm, 36 mm, center: [30 mm, -1 mm]) }
+  back = extrude(back_plan, pad_h)
+  // Two teeth, placed to miss the plugs in the middle of each board edge
+  sketch teeth_plan on xy {
+    long_tooth = rect(5.2 mm, 12 mm, center: [28.9 mm, 10 mm])
+    short_tooth = rect(5.2 mm, 6 mm, center: [28.9 mm, -15 mm])
+  }
+  teeth = extrude(teeth_plan, pad_h)
+  // V groove that centres the board edge and carries it from below
+  // why: the groove only touches the two corners of the board edge, so it stays clear of the parts
+  sketch groove_plan on xz { vee = polygon([[25.3 mm, 9 mm], [28.3 mm, 6 mm], [25.3 mm, 3 mm]]) }
+  vee = cut(groove_plan)
+  // Countersunk screws sit flush between the teeth
+  screws = hole(back.left, at: [[8.5 mm, 6 mm], [-0.5 mm, 6 mm]], d: 3.4 mm, countersink_d: 6.4 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(back.right, at: [-1 mm, 6 mm])
+  frame screw_seats = axis(screws, at: back.left)
+}

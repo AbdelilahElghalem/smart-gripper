@@ -1,0 +1,41 @@
+partdown 3
+part "Body plate" {
+  material "6061-T6"
+  color "#d5d8db"
+  made by machine
+
+  param body_l = 150 mm in 150..200 mm "Length"
+  param body_t = 12 mm in 10..16 mm "Thickness"
+  let motor_y = 31 mm
+
+  // The main plate that everything hangs from
+  sketch plan on xy(116 mm) { outline = rect(body_l, 70 mm, center: [0, 15 mm], corner: 6 mm) }
+  plate = extrude(plan, body_t)
+  // Material taken off the back corners to save weight
+  sketch corner_plan on plate.top { corners = rect(26 mm, 36 mm, center: [66 mm, 36 mm], corner: 5 mm) + rect(26 mm, 36 mm, center: [-66 mm, 36 mm], corner: 5 mm) }
+  corners = cut(corner_plan)
+  // Seat that centres the motor, with a 3 mm floor
+  sketch seat_plan on plate.top { seat = circle(d: 25.2 mm, center: [0, motor_y]) }
+  motor_seat = cut(seat_plan, depth: body_t - 3 mm)
+  shaft_hole = hole(plate.bottom, at: [0, motor_y, 116 mm], d: 7.4 mm)
+  motor_screws = hole(plate.bottom, at: [[-8.5 mm, motor_y, 116 mm], [8.5 mm, motor_y, 116 mm]], d: 3.4 mm, countersink_d: 6 mm)
+  // Way through for the board, load cell and motor cables
+  sketch cable_plan on plate.top { cable = rect(18 mm, 7 mm, center: [0, -12.5 mm], corner: 2 mm) }
+  cable_slot = cut(cable_plan)
+  rail_taps = hole(plate.bottom, at: row(from: [-62.5 mm, 0], to: [62.5 mm, 0], count: 6), thread: "M3", depth: 8 mm)
+  side_screws = hole(plate.bottom, at: [[-37 mm, -13 mm, 116 mm], [37 mm, -13 mm, 116 mm], [37 mm, 43 mm, 116 mm], [-37 mm, 43 mm, 116 mm]], d: 4.5 mm, counterbore_d: 8 mm, counterbore_depth: 4.5 mm)
+  front_taps = hole(plate.front, at: [[-14 mm, 122 mm], [14 mm, 122 mm]], thread: "M4", depth: 10 mm)
+  back_taps = hole(plate.back, at: [[-14 mm, 122 mm], [14 mm, 122 mm]], thread: "M4", depth: 9 mm)
+  rim = chamfer(edges(plate.top, plate.sides), 1 mm)
+
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame mirror_o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [-1, 0, 0])
+  frame slide_right = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame slide_left = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  frame motor_face = place(origin: [0, motor_y, 119 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame pinion_axis = place(origin: [0, motor_y, 107 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame held_board = place(origin: [0, 0, 6.8 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame palm_board = place(origin: [0, 16.4 mm, 56 mm], z: [0, 0, -1], x: [-1, 0, 0])
+  frame motor_seats = axis(motor_screws, at: plate.bottom)
+  frame side_seats = axis(side_screws, at: side_screws[0].counterbore_floor)
+}

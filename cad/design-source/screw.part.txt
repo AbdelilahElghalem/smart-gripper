@@ -1,0 +1,17 @@
+partdown 3
+part "Cap screw" {
+  material "304 stainless"
+  color "#9da3a9"
+  bought
+  param d = 4 mm in 3..6 mm "Thread"
+  param length = 12 mm in 5..25 mm "Length"
+  designation "ISO 4762 M{d:mm} x {length:mm}"
+  // Socket head, then the plain rod in place of a thread
+  sketch head_plan on xy { outline = circle(d: 1.5 * d + 1 mm) - ngon(6, across: 0.8 * d) }
+  head = extrude(head_plan, d)
+  sketch web_plan on xy { outline = circle(d: 1.5 * d) }
+  web = extrude(web_plan, 0.45 * d)
+  sketch rod_plan on xy { outline = circle(d: d) }
+  rod = extrude(rod_plan, length, down: true)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

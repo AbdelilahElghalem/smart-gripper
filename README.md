@@ -45,6 +45,11 @@ The function test of the board is a simulation: 32 of 36 checks passed, 1 is mar
 
 The motor can push about 175 N per finger when stalled, but the load cells are rated for about 59 N, so the motor controller must limit the current. Have someone qualified check the design before you build it.
 
+## Suggested next steps
+
+1. **Slow down before contact.** Closing on a hard object at 20 mm/s settles at 14.3 N, over the 12 N limit. At 5 mm/s it settles at 11.3 N and passes. Close fast at first, then drop to 5 mm/s before the fingers reach the object.
+2. **Make the stop signal a pulse.** Today a steady low line means "safe to close", so a short to ground or a shorted Q1 looks safe. If the board toggles the line from its control loop and the motor controller stops when the pulses stop, both faults stop the motor.
+
 ## Checks
 
 ```sh

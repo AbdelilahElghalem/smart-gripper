@@ -11,9 +11,9 @@ The public page is one `index.html`. Everything is inside the file, so it also r
 
 ![The sensor board](images/sensor-board.webp)
 
-The board mounted in the gripper, between the two fingers and under its clear cover:
+The complete gripper: the sensor board under its clear cover, one load cell in each finger (shown in orange), and the grooved fingertips:
 
-![The sensor board mounted in the gripper under its clear cover](images/board-in-gripper.jpg)
+![The complete gripper with the sensor board, both load cells and the fingertips](images/gripper-complete.jpg)
 
 ## What the animation shows
 

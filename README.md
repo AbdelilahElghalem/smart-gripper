@@ -11,6 +11,10 @@ The public page is one `index.html`. Everything is inside the file, so it also r
 
 ![The sensor board](images/sensor-board.webp)
 
+The board mounted in the gripper, between the two fingers and under its clear cover:
+
+![The sensor board mounted in the gripper under its clear cover](images/board-in-gripper.jpg)
+
 ## What the animation shows
 
 1. **Assembly:** the real board gets its parts, mounts in the gripper, and gets its clear cover, load cells and fingertips
